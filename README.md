@@ -130,4 +130,128 @@ reproducible analysis.
   measured from the point of percussion to the extended point is
   calculated.
 
+- **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**.
+  Calculated as the angle formed by the point of percussion (landmark 1)
+  and the two platform lateral landmarks (landmarks 2 and 3).
+
+- **Platform perimeter.** Calculated as the area enclosed by the convex
+  hull defined by the three platform curve segments, which include the
+  left interior curve, the right interior curve, and the exterior
+  platform curve. This approach uses the full perimeter geometry to
+  provide a measurement of platform size that is independent of platform
+  topography and captures the overall extent of the platform surface.
+
+- **Fracture angle.** calculated by deriving two vectors from the
+  landmark configuration, each obtained through a PCA regression on its
+  respective set of landmarks. One vector is computed from the
+  platform‑perimeter landmarks, and the second from the edge landmarks.
+  The angle formed at the intersection of these PCA‑derived vectors
+  provides the fracture angle.
+
+- **• Bilateral Platform Angle (BPA).** A modified version of the
+  original proposal(Pop et al. 2017), it is calculated using three
+  vectors derived from the landmark configuration. The first corresponds
+  to platform depth and originates at the point of percussion. The
+  second vector extends from the left platform landmark to the tenth
+  landmark along the left side of the edge, and the third extends from
+  the right platform landmark to the tenth landmark along the right side
+  of the edge. BPA is defined as the average of the angles formed
+  between the platform‑depth vector and each of the two edge vectors.
+
+- **Edge length.** Calculated as the sum of the linear distances between
+  each pair of consecutive landmarks that define the edge curve. This
+  produces a continuous measurement of edge extent based directly on the
+  ordered 3D landmark sequence.
+
+- **Mean absolute curvature (MAC) of the edge.** Calculated by first
+  fitting a best‑fit PCA 3D regression line to the edge landmarks. For
+  each landmark, its perpendicular distance to this PCA line is
+  computed, producing a one‑dimensional deviation profile along the
+  edge. The second difference of this profile is then calculated,
+  capturing how much each landmark deviates from the local linear trend
+  defined by its immediate neighbors. The mean of the absolute second
+  differences provides a global measure of how non‑linear or sinuous the
+  edge is, offering a rotation‑invariant descriptor of overall edge
+  curvature.
+
+- **Flake perimeter.** Computed by projecting all perimeter landmarks
+  (edge curve and exterior platform curve) onto a best‑fit 2D plane
+  derived from an SVD regression of the 3D coordinates. The projected
+  points form a closed polygon whose area is calculated using the
+  shoelace algorithm.
+
+- **Long-axis length.** Linear distance from the point of percussion to
+  the furthest landmark along the edge curve. The edge is first
+  resampled to 600 evenly spaced landmarks, and the maximum distance
+  between landmark 1 and any of these resampled edge points is taken as
+  the long‑axis length.
+
+- **Axial length.** Defined as the linear distance from the point of
+  percussion to the edge landmark that lies perpendicular to the
+  platform width vector. The perpendicular direction is computed from
+  the vector connecting the two platform‑width landmarks, and the axial
+  length corresponds to the intersection between this perpendicular line
+  and the closest point on the resampled edge curve.
+
+- **Box length.** Defined by extending the axial‑length vector
+  (perpendicular to the platform width vector) until it reaches a point
+  that forms a 90º angle with the distal long‑axis point. The resulting
+  measurement corresponds to the linear distance between the point of
+  percussion and this extended intersection point.
+
+- **Long-axis width**. A perpendicular line is defined at the midpoint
+  of the long-axis vector, and the two edge landmarks it intersects
+  (taken from the previously resampled 600‑point edge curve) are
+  identified. Long‑axis width is the linear distance between these two
+  intersection points.
+
+- **Axial width.** Uses the same procedure than the long-axis width, but
+  taking as a reference the axial length to generate the midpoint and
+  corresponding perpendicular line.
+
+- **Box width.** Uses the same procedure than the long-axis width, but
+  taking as a reference the box length to generate the midpoint and
+  corresponding perpendicular line.
+
+- **Mean thickness.** Derived from the landmarks, it is calculated by
+  pairing each dorsal‑surface landmark with its closest ventral‑surface
+  counterpart, and the linear distance between the two is computed. This
+  procedure yields 150 thickness values, and mean thickness corresponds
+  to the average of these paired distances.
+
+- **Maximum thickness.** Among the previously calculated 150 paired
+  distances, maximum thickness corresponds to the largest value,
+  representing the point of greatest dorsal–ventral separation across
+  the flake.
+
+- **Long-axis thickness.** Selects the closest dorsal ventral landmarks
+  at the midpoint of the long-axis length, and calculates the distance
+  between both of them.
+
+- **Axial thickness**. Selects the closest dorsal ventral landmarks at
+  the midpoint of the axial length, and calculates the distance between
+  both of them.
+
+- **Box thickness.** Selects the closest dorsal ventral landmarks at the
+  midpoint of the box length, and calculates the distance between both
+  of them.
+
+- **Platform surface area.** Uses the platform‑surface landmarks to
+  reconstruct topography and calculate the surface area enclosed by the
+  platform‑curve landmarks. The landmarks are first aligned using a
+  PCA‑based rotation that centres the configuration and orients its
+  principal axes to the XY plane. A triangulated mesh is then generated
+  from the rotated points, and only triangles whose normals fall within
+  a specified angular threshold toward +Z are retained. The area of this
+  filtered mesh represents the platform surface area, incorporating the
+  local topography captured by the platform surface landmarks.
+
+- **Surface area of the dorsal side**. Uses the same procedure as for
+  platform surface area, but using the landmarks corresponding to the
+  dorsal surface and flake edge.
+
+- **Surface area of the ventral side.** Uses the same procedure as for
+  platform surface area, but using the landmarks corresponding to the
+  ventral surface and flake edge.
+
 </div>
