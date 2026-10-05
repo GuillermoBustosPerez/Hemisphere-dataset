@@ -1,0 +1,544 @@
+"Landmark","x","y","z"
+"Point of percussion",-7.354,1.5124,35.8484
+"Left platform side",-5.0444,9.8429,36.1951
+"Rigth platform side",-4.9711,-5.1448,39.4185
+"Left Interior Platform Outline",-7.354,1.5124,35.8484
+"Left Interior Platform Outline",-7.37563557036877,2.49948822952182,35.7104479285717
+"Left Interior Platform Outline",-7.2438428016931,3.45596383730236,35.6829025303139
+"Left Interior Platform Outline",-6.94482380238044,4.37176679440017,35.7982183684773
+"Left Interior Platform Outline",-6.61827961323964,5.27553326428351,35.9349648923027
+"Left Interior Platform Outline",-6.32699023545063,6.19682099417129,36.0281908283581
+"Left Interior Platform Outline",-6.04688348317931,7.12504036636763,36.0798906543557
+"Left Interior Platform Outline",-5.73657384934245,8.04442157722437,36.110077706363
+"Left Interior Platform Outline",-5.3734426856814,8.94472277839294,36.1329037684305
+"Left Interior Platform Outline",-5.0444,9.8429,36.1951
+"Exterior Platform Outline",-5.0444,9.8429,36.1951
+"Exterior Platform Outline",-4.70313769568875,9.25535131217882,36.6836427131416
+"Exterior Platform Outline",-4.44354192483429,8.60083949318578,37.1121250811359
+"Exterior Platform Outline",-4.28891309164858,7.85379387305017,37.4198076743364
+"Exterior Platform Outline",-4.21297229145971,7.06287008967144,37.6374744268443
+"Exterior Platform Outline",-4.1828323884235,6.2572247168838,37.8090104297056
+"Exterior Platform Outline",-4.1693309557798,5.449735125051,37.9740586804086
+"Exterior Platform Outline",-4.16343234115063,4.64290190933764,38.1427315510502
+"Exterior Platform Outline",-4.16470867462948,3.83597058846259,38.3110248840847
+"Exterior Platform Outline",-4.17386179660551,3.02801519927299,38.4740595754354
+"Exterior Platform Outline",-4.18907490138367,2.21821567499268,38.6271512086663
+"Exterior Platform Outline",-4.20848180358856,1.40612529343085,38.7671720698873
+"Exterior Platform Outline",-4.23245607779146,0.591040696804276,38.8876717239709
+"Exterior Platform Outline",-4.26588165304093,-0.225550685386319,38.9950914493617
+"Exterior Platform Outline",-4.31977504255957,-1.04202940476111,39.0947168467159
+"Exterior Platform Outline",-4.39911397047601,-1.85691514576908,39.1900802367786
+"Exterior Platform Outline",-4.50057886596693,-2.67035557848095,39.2760864717024
+"Exterior Platform Outline",-4.62228364581149,-3.48261305963915,39.3455535252363
+"Exterior Platform Outline",-4.75897753509181,-4.29376625090527,39.3984772527896
+"Exterior Platform Outline",-4.9711,-5.1448,39.4185
+"Right Interior Platform Outline",-4.9711,-5.1448,39.4185
+"Right Interior Platform Outline",-5.29962182990872,-4.40460634150894,38.9954560510319
+"Right Interior Platform Outline",-5.6384306168529,-3.71498357071843,38.5671545367991
+"Right Interior Platform Outline",-5.95608468667499,-3.00547818080362,38.156057176533
+"Right Interior Platform Outline",-6.19763889487718,-2.24210677749363,37.7971350313091
+"Right Interior Platform Outline",-6.32196941806629,-1.42171426688281,37.5178884537042
+"Right Interior Platform Outline",-6.39878305437564,-0.583341353104501,37.2631885409082
+"Right Interior Platform Outline",-6.53478528106667,0.217468878517038,36.9523578552121
+"Right Interior Platform Outline",-6.83633222078143,0.912550778464033,36.5073078339096
+"Right Interior Platform Outline",-7.354,1.5124,35.8484
+"Flake Edge Landmarks",-5.0444,9.8429,36.1951
+"Flake Edge Landmarks",-4.74991527341782,9.88689774767,35.1572607941925
+"Flake Edge Landmarks",-4.4973727046832,10.0893392367416,34.2055268870706
+"Flake Edge Landmarks",-4.28648677566966,10.2934788910067,33.2441171029707
+"Flake Edge Landmarks",-4.24646282614838,10.0325062879047,32.2825610044225
+"Flake Edge Landmarks",-4.30935551212628,9.56559080781359,31.396682562654
+"Flake Edge Landmarks",-4.35438929910725,9.25183342853993,30.444375215946
+"Flake Edge Landmarks",-4.35054640774969,9.10804860413641,29.451067010693
+"Flake Edge Landmarks",-4.29960780892855,9.05157976632738,28.4491827368824
+"Flake Edge Landmarks",-4.21070835313559,9.05432256227743,27.4481967533658
+"Flake Edge Landmarks",-4.09325678632202,9.10437468481418,26.4513202424367
+"Flake Edge Landmarks",-3.9510098486041,9.18847264281579,25.4598686443828
+"Flake Edge Landmarks",-3.78640922664411,9.28664901304849,24.4731235409481
+"Flake Edge Landmarks",-3.59853907660526,9.38107419557282,23.4901749838576
+"Flake Edge Landmarks",-3.38916046578312,9.45491223247194,22.5099047335035
+"Flake Edge Landmarks",-3.16076633431759,9.4967734969113,21.5320471627006
+"Flake Edge Landmarks",-2.91717507067017,9.49761911471147,20.5570512987484
+"Flake Edge Landmarks",-2.66274834854295,9.45564074392921,19.5857182710451
+"Flake Edge Landmarks",-2.39926502125731,9.37464425669436,18.6190913145007
+"Flake Edge Landmarks",-2.12760678980201,9.27172647388806,17.6567295122485
+"Flake Edge Landmarks",-1.8477482715783,9.16493104771012,16.6971475497306
+"Flake Edge Landmarks",-1.56454599566746,9.07812984959399,15.7366723737087
+"Flake Edge Landmarks",-1.28662415330245,9.03309977326011,14.7719316824976
+"Flake Edge Landmarks",-1.02504651140463,9.06289483151873,13.802397522128
+"Flake Edge Landmarks",-0.786419991291327,9.20872233455698,12.8385503456071
+"Flake Edge Landmarks",-0.575496362047446,9.53498814870023,11.9140723599534
+"Flake Edge Landmarks",-0.375858409135942,10.0592395243733,11.0812670469526
+"Flake Edge Landmarks",-0.157190511084482,10.699971985923,10.3381969766817
+"Flake Edge Landmarks",0.0220918941261308,11.2712564103167,9.54205731969626
+"Flake Edge Landmarks",0.0190149830176218,11.4199436147661,8.54785304210569
+"Flake Edge Landmarks",-0.143988407852297,11.0668158164483,7.62745795863401
+"Flake Edge Landmarks",-0.192542575894098,10.7853920503079,6.66361012087873
+"Flake Edge Landmarks",-0.128757062315051,10.6026036039041,5.67802556339503
+"Flake Edge Landmarks",-0.103124460923673,10.2886538299806,4.72593315125239
+"Flake Edge Landmarks",-0.135823298742977,9.76019209451378,3.87607315090414
+"Flake Edge Landmarks",-0.183389796393792,9.04949843651205,3.16958137553737
+"Flake Edge Landmarks",-0.223923177034235,8.24028680277322,2.57496427103252
+"Flake Edge Landmarks",-0.250245299180664,7.40807460142418,2.01174480958064
+"Flake Edge Landmarks",-0.266079448998434,6.56177024847245,1.46994048534578
+"Flake Edge Landmarks",-0.283290163463456,5.6806510923722,0.988098345521072
+"Flake Edge Landmarks",-0.304870148272063,4.75938919952955,0.588954762427901
+"Flake Edge Landmarks",-0.318548906603161,3.8048476565208,0.276171890198922
+"Flake Edge Landmarks",-0.308120675682261,2.82902864998165,0.0369470194447819
+"Flake Edge Landmarks",-0.269230070045131,1.83969822868428,-0.136245334275771
+"Flake Edge Landmarks",-0.233943465394247,0.84372418562734,-0.267441425338781
+"Flake Edge Landmarks",-0.233635509930171,-0.154704908914586,-0.383126644494113
+"Flake Edge Landmarks",-0.276279207995627,-1.1542875413518,-0.478983811251316
+"Flake Edge Landmarks",-0.333452448467107,-2.15661467117338,-0.517829739631009
+"Flake Edge Landmarks",-0.376319341314119,-3.15816733855921,-0.462507780448365
+"Flake Edge Landmarks",-0.394321703233411,-4.15099098646983,-0.311504551078011
+"Flake Edge Landmarks",-0.392837394367755,-5.13152334400826,-0.0911356503590535
+"Flake Edge Landmarks",-0.376081120403806,-6.09699234016073,0.187377874032389
+"Flake Edge Landmarks",-0.333712567701719,-7.02543511413517,0.569136457677307
+"Flake Edge Landmarks",-0.265922863657092,-7.89679168831306,1.06444262525146
+"Flake Edge Landmarks",-0.196085860041424,-8.73483502976423,1.61505211749802
+"Flake Edge Landmarks",-0.145117213059901,-9.56923470297987,2.17330258203106
+"Flake Edge Landmarks",-0.106204107279705,-10.3812559399231,2.76378592980824
+"Flake Edge Landmarks",-0.0689585176895356,-11.1419043017897,3.41819826791567
+"Flake Edge Landmarks",-0.033383327179962,-11.841616385761,4.13819468830942
+"Flake Edge Landmarks",-0.0098929033306903,-12.4920655414782,4.90391760198936
+"Flake Edge Landmarks",-0.0133415849850531,-13.1005227751869,5.70333855710425
+"Flake Edge Landmarks",-0.0707578747783289,-13.630739199925,6.55310258400609
+"Flake Edge Landmarks",-0.176722672073168,-14.059165549843,7.45443666732887
+"Flake Edge Landmarks",-0.283717796681024,-14.4051292310008,8.39140574167554
+"Flake Edge Landmarks",-0.356547098863339,-14.7336372131675,9.33840362455434
+"Flake Edge Landmarks",-0.406436632711772,-15.1315727967455,10.2576316765808
+"Flake Edge Landmarks",-0.457249998276286,-15.59030096898,11.1506347532797
+"Flake Edge Landmarks",-0.53358508907775,-15.9222591929286,12.083179713681
+"Flake Edge Landmarks",-0.646732128830161,-15.9070797264565,13.0600609333814
+"Flake Edge Landmarks",-0.778533526064183,-15.5984117294354,14.0068796786234
+"Flake Edge Landmarks",-0.906431945831045,-15.3065597504198,14.9565391612606
+"Flake Edge Landmarks",-1.03498986761607,-15.1716704881548,15.9422604285834
+"Flake Edge Landmarks",-1.19290937216291,-15.1067583586911,16.9323806313498
+"Flake Edge Landmarks",-1.40782379502905,-15.0015862090959,17.9079076324067
+"Flake Edge Landmarks",-1.65928576942014,-14.8318735466736,18.8661813065235
+"Flake Edge Landmarks",-1.90649713674543,-14.6323807386952,19.819880884556
+"Flake Edge Landmarks",-2.12756675652939,-14.4223907723101,20.7777910760429
+"Flake Edge Landmarks",-2.3374548018628,-14.1945144768177,21.7341198000411
+"Flake Edge Landmarks",-2.55120882129286,-13.9488628817501,22.6851587798823
+"Flake Edge Landmarks",-2.7624059642131,-13.708325592734,23.6380913216209
+"Flake Edge Landmarks",-2.9600168680646,-13.4995585777548,24.601094204385
+"Flake Edge Landmarks",-3.13593410325116,-13.3230988652947,25.5747591631277
+"Flake Edge Landmarks",-3.28680719946586,-13.1486705338029,26.5530399951125
+"Flake Edge Landmarks",-3.410713122915,-12.9494595215788,27.5302721835353
+"Flake Edge Landmarks",-3.50307864713725,-12.7318193113794,28.5071511241267
+"Flake Edge Landmarks",-3.55495716761852,-12.5332058382581,29.490953294142
+"Flake Edge Landmarks",-3.57109305730564,-12.3709445543102,30.4828908440341
+"Flake Edge Landmarks",-3.5710009364165,-12.2189450872238,31.4765988752221
+"Flake Edge Landmarks",-3.56325782839935,-12.0631724225462,32.4696918556142
+"Flake Edge Landmarks",-3.50140016074734,-11.9761633322232,33.4686713981251
+"Flake Edge Landmarks",-3.36084385677595,-11.9798137523374,34.4629518237258
+"Flake Edge Landmarks",-3.25927781507426,-11.7281324674401,35.4206349817952
+"Flake Edge Landmarks",-3.31162027418194,-11.0580049539173,36.1099672297256
+"Flake Edge Landmarks",-3.46266719516641,-10.1910219836992,36.5925241385182
+"Flake Edge Landmarks",-3.61207890214574,-9.35298200465794,37.1259247973995
+"Flake Edge Landmarks",-3.74134893038413,-8.56140632031241,37.7310145286754
+"Flake Edge Landmarks",-3.86466941452458,-7.76753717670292,38.3352201944996
+"Flake Edge Landmarks",-4.06645280880934,-6.92816549837684,38.8489249261961
+"Flake Edge Landmarks",-4.43414997980504,-6.06042656762126,39.1893831618201
+"Flake Edge Landmarks",-4.9711,-5.1448,39.4185
+"Platform Surface",-4.6837,0.02,38.7624
+"Platform Surface",-5.0518,3.3965,37.7477
+"Platform Surface",-6.0565,2.3986,37.0075
+"Platform Surface",-6.0111,-0.7534,37.6849
+"Platform Surface",-5.0886,5.1999,37.4312
+"Platform Surface",-5.5937,5.308,36.9488
+"Platform Surface",-6.3379,2.9182,36.6622
+"Platform Surface",-4.8721,8.7622,36.8486
+"Platform Surface",-4.4722,5.3794,37.89
+"Platform Surface",-5.755,-2.0468,38.178
+"Platform Surface",-4.6142,0.6536,38.7469
+"Platform Surface",-6.296,3.5347,36.6282
+"Platform Surface",-6.5667,2.3111,36.5464
+"Platform Surface",-5.6835,1.1375,37.623
+"Platform Surface",-4.4475,5.9151,37.789
+"Platform Surface",-5.2693,-0.6108,38.3601
+"Platform Surface",-5.4244,3.406,37.4078
+"Platform Surface",-5.7738,6.8536,36.4477
+"Platform Surface",-5.9822,4.6781,36.7088
+"Platform Surface",-5.2223,7.1926,36.8942
+"Platform Surface",-5.6042,-2.7627,38.4627
+"Platform Surface",-5.5082,-0.175,38.131
+"Platform Surface",-4.6059,8.2931,37.1378
+"Platform Surface",-6.8379,3.7117,36.1165
+"Platform Surface",-4.7973,3.9891,37.9104
+"Platform Surface",-4.9416,1.5254,38.2448
+"Platform Surface",-4.8391,4.6011,37.7789
+"Platform Surface",-5.7582,2.8874,37.1905
+"Platform Surface",-5.0332,-0.986,38.6411
+"Platform Surface",-5.1317,4.0028,37.6183
+"Platform Surface",-4.4535,2.3677,38.457
+"Platform Surface",-4.7878,6.4224,37.4264
+"Platform Surface",-4.8616,-2.6851,39.1202
+"Platform Surface",-5.9109,-1.4076,37.9042
+"Platform Surface",-6.074,5.1651,36.515
+"Platform Surface",-4.9675,0.4446,38.5311
+"Platform Surface",-5.186,4.5757,37.4705
+"Platform Surface",-4.8148,1.0966,38.5138
+"Platform Surface",-5.1492,5.7165,37.2812
+"Platform Surface",-5.1374,-3.7992,39.0965
+"Platform Surface",-4.6785,2.7315,38.2033
+"Platform Surface",-4.6637,1.8684,38.3988
+"Platform Surface",-4.7868,5.2232,37.6917
+"Platform Surface",-4.9961,2.8091,37.9234
+"Platform Surface",-6.8254,1.7493,36.4173
+"Platform Surface",-4.3548,3.731,38.2635
+"Platform Surface",-5.8481,1.781,37.32
+"Platform Surface",-5.5489,0.4777,37.9205
+"Platform Surface",-6.0371,1.2163,37.262
+"Platform Surface",-5.8576,3.42,36.9993
+"Platform Surface",-6.3156,0.6974,37.0985
+"Platform Surface",-5.3472,2.838,37.5828
+"Platform Surface",-4.485,4.7793,37.9939
+"Platform Surface",-6.1423,0.0355,37.4061
+"Platform Surface",-4.7813,5.8361,37.5637
+"Platform Surface",-5.2004,1.6422,37.9803
+"Platform Surface",-4.4583,4.2143,38.1201
+"Platform Surface",-4.7812,-1.3768,38.9348
+"Platform Surface",-5.3483,-1.3414,38.4254
+"Platform Surface",-5.7911,-0.1135,37.8171
+"Platform Surface",-5.0808,-1.7214,38.7336
+"Platform Surface",-6.8603,3.2529,36.1641
+"Platform Surface",-6.4572,1.3675,36.8346
+"Platform Surface",-5.3804,-2.0899,38.5379
+"Platform Surface",-5.5001,3.9381,37.2777
+"Platform Surface",-4.8103,-2.0785,39.04
+"Platform Surface",-5.88,0.5715,37.5521
+"Platform Surface",-4.6749,-0.6931,38.8847
+"Platform Surface",-4.8641,7.0023,37.2386
+"Platform Surface",-5.924,5.981,36.4979
+"Platform Surface",-4.5019,7.7419,37.3245
+"Platform Surface",-5.4075,1.0817,37.9675
+"Platform Surface",-5.4486,6.5109,36.85
+"Platform Surface",-4.7062,3.3841,38.0574
+"Platform Surface",-5.6548,4.3273,37.0803
+"Platform Surface",-5.2105,-2.6996,38.8165
+"Platform Surface",-4.9979,-0.2547,38.5554
+"Platform Surface",-5.4733,4.9163,37.14
+"Platform Surface",-4.8341,7.6625,37.1219
+"Platform Surface",-5.5827,5.811,36.8575
+"Platform Surface",-5.2787,0.2707,38.2934
+"Platform Surface",-5.2632,2.2544,37.7858
+"Platform Surface",-6.9758,2.6308,36.1037
+"Platform Surface",-4.9328,2.1849,38.1075
+"Platform Surface",-5.0829,8.1236,36.8157
+"Platform Surface",-4.3572,3.1302,38.3743
+"Platform Surface",-4.8674,-3.3027,39.2314
+"Platform Surface",-6.5897,4.2544,36.23
+"Platform Surface",-6.1625,4.0805,36.6487
+"Platform Surface",-4.4789,6.4672,37.6265
+"Platform Surface",-5.5861,-0.9059,38.1211
+"Platform Surface",-5.5168,7.6385,36.5169
+"Platform Surface",-5.1379,0.9337,38.2631
+"Platform Surface",-5.6273,2.3198,37.4287
+"Platform Surface",-5.1431,6.3034,37.1537
+"Platform Surface",-4.4778,7.0928,37.4841
+"Platform Surface",-6.2555,1.8478,36.921
+"Platform Surface",-5.4449,-3.418,38.7335
+"Platform Surface",-5.5043,1.7077,37.6697
+"Platform Surface",-4.4453,1.4101,38.6788
+"Ventral Surface",-0.1966,-10.4609,4.4081
+"Ventral Surface",-6.7226,-1.7385,33.2959
+"Ventral Surface",-6.009,-3.5792,36.9461
+"Ventral Surface",-2.0913,2.2918,13.7315
+"Ventral Surface",-0.9591,-1.2596,4.9635
+"Ventral Surface",-3.9987,0.8607,21.3598
+"Ventral Surface",-4.4095,-4.4915,24.0506
+"Ventral Surface",-0.4924,4.0937,2.1601
+"Ventral Surface",-7.1471,1.0201,32.0138
+"Ventral Surface",-5.6399,3.9588,27.7467
+"Ventral Surface",-5.2448,-4.7088,26.6525
+"Ventral Surface",-6.2378,-3.7361,31.7839
+"Ventral Surface",-6.876,-0.2363,35.2105
+"Ventral Surface",-0.3617,-5.3047,0.8305
+"Ventral Surface",-5.9016,-4.5808,34.993
+"Ventral Surface",-6.452,4.9427,34.4058
+"Ventral Surface",-3.5258,-12.3384,26.1354
+"Ventral Surface",-5.975,-2.4463,27.9632
+"Ventral Surface",-5.4728,-4.5165,37.7597
+"Ventral Surface",-1.1141,1.0624,6.6824
+"Ventral Surface",-3.3277,-11.8011,23.7692
+"Ventral Surface",-3.6339,-5.5383,21.5407
+"Ventral Surface",-6.6525,-1.2982,35.9422
+"Ventral Surface",-1.1734,-12.37,11.48
+"Ventral Surface",-2.8275,-8.5327,17.6399
+"Ventral Surface",-0.432,0.2732,0.8537
+"Ventral Surface",-1.3106,-9.0504,10.0279
+"Ventral Surface",-4.4602,-9.301,33.145
+"Ventral Surface",-5.373,7.3294,32.2369
+"Ventral Surface",-4.5035,2.2306,23.3043
+"Ventral Surface",-5.5807,2.3419,26.6131
+"Ventral Surface",-6.01,0.8165,27.5121
+"Ventral Surface",-6.4139,-2.1186,30.6326
+"Ventral Surface",-4.9161,-6.5203,37.0729
+"Ventral Surface",-0.8907,2.3424,4.218
+"Ventral Surface",-3.4403,6.7206,20.1586
+"Ventral Surface",-3.8884,-11.4893,31.2483
+"Ventral Surface",-2.5736,3.063,16.1653
+"Ventral Surface",-2.1385,-1.1567,12.8794
+"Ventral Surface",-5.8787,5.8337,31.7436
+"Ventral Surface",-0.4974,-7.46,4.6448
+"Ventral Surface",-3.5048,8.4091,21.3816
+"Ventral Surface",-3.6986,-10.2865,24.9677
+"Ventral Surface",-3.3084,5.193,19.1398
+"Ventral Surface",-5.7024,-5.9436,30.2205
+"Ventral Surface",-5.0713,0.7241,24.718
+"Ventral Surface",-6.9705,2.4673,31.9958
+"Ventral Surface",-4.1591,5.1508,22.4766
+"Ventral Surface",-1.5536,6.9604,13.5251
+"Ventral Surface",-6.3581,2.9616,29.6619
+"Ventral Surface",-0.8832,-8.0418,7.2857
+"Ventral Surface",-2.5112,4.942,16.4293
+"Ventral Surface",-3.3457,-10.217,22.1698
+"Ventral Surface",-7.264,2.1334,34.2781
+"Ventral Surface",-0.9676,-14.9936,13.3751
+"Ventral Surface",-2.7104,-13.308,21.8922
+"Ventral Surface",-2.6895,-2.7566,15.8033
+"Ventral Surface",-0.938,-4.864,6.0476
+"Ventral Surface",-4.6431,-8.0816,35.2977
+"Ventral Surface",-6.6262,1.43,29.813
+"Ventral Surface",-5.0645,-2.6508,25.1372
+"Ventral Surface",-4.8691,5.1733,25.6416
+"Ventral Surface",-4.3361,-9.0622,27.4295
+"Ventral Surface",-5.1945,6.8662,29.4617
+"Ventral Surface",-5.8722,-4.1985,29.2204
+"Ventral Surface",-3.6683,-10.7459,35.1938
+"Ventral Surface",-4.1275,8.2756,24.3428
+"Ventral Surface",-3.8323,-11.7849,29.1836
+"Ventral Surface",-2.8212,-11.9802,20.5773
+"Ventral Surface",-0.4978,9.4278,8.028
+"Ventral Surface",-1.2331,-2.4599,7.5649
+"Ventral Surface",-1.7835,1.6087,11.2776
+"Ventral Surface",-1.3356,8.224,13.6233
+"Ventral Surface",-6.5038,-0.4254,29.4993
+"Ventral Surface",-6.1813,4.5023,30.6233
+"Ventral Surface",-0.628,-4.0914,3.8101
+"Ventral Surface",-4.1924,6.681,23.3582
+"Ventral Surface",-4.8529,3.6863,24.7649
+"Ventral Surface",-5.4876,5.4606,28.659
+"Ventral Surface",-5.5541,7.8115,34.8967
+"Ventral Surface",-3.9013,-9.3359,36.364
+"Ventral Surface",-0.8533,-11.2573,8.8836
+"Ventral Surface",-2.1546,-12.3448,17.4252
+"Ventral Surface",-4.237,-7.5301,37.7252
+"Ventral Surface",-3.2506,1.0977,18.2619
+"Ventral Surface",-3.9276,-8.4834,24.6426
+"Ventral Surface",-0.5138,1.5888,2.0879
+"Ventral Surface",-1.5917,-0.2966,9.4632
+"Ventral Surface",-3.4702,2.966,19.2571
+"Ventral Surface",-3.2677,-3.6782,18.8554
+"Ventral Surface",-2.1579,-10.5679,15.8156
+"Ventral Surface",-3.3992,-8.2034,21.3292
+"Ventral Surface",-5.8356,-5.3901,32.7672
+"Ventral Surface",-5.9893,6.32,34.5225
+"Ventral Surface",-6.9766,-0.4361,32.251
+"Ventral Surface",-0.3816,-2.2125,0.2891
+"Ventral Surface",-1.5048,-12.7386,14.2923
+"Ventral Surface",-3.1945,-6.4493,19.0727
+"Ventral Surface",-0.4963,-10.3674,6.3037
+"Ventral Surface",-4.7409,6.6794,26.4854
+"Ventral Surface",-1.7178,-3.4761,10.5132
+"Ventral Surface",-2.6842,-0.1965,16.0825
+"Ventral Surface",-4.4321,-0.9793,23.1794
+"Ventral Surface",-4.8912,-6.8265,27.2949
+"Ventral Surface",-0.3305,-5.812,2.6488
+"Ventral Surface",-0.5732,-1.1243,2.8256
+"Ventral Surface",-6.9888,3.2443,34.2483
+"Ventral Surface",-0.9283,4.6915,5.8911
+"Ventral Surface",-4.3709,-9.8232,30.3062
+"Ventral Surface",-4.8174,9.0381,32.7721
+"Ventral Surface",-2.8627,-10.4074,19.1311
+"Ventral Surface",-0.4005,-2.9851,1.7754
+"Ventral Surface",-1.6096,-10.14,12.7821
+"Ventral Surface",-2.1032,-13.6737,18.9219
+"Ventral Surface",-0.5686,9.5285,10.6077
+"Ventral Surface",-2.2179,-4.5548,13.3338
+"Ventral Surface",-1.6877,-6.8947,11.5591
+"Ventral Surface",-5.4346,-6.9017,34.0603
+"Ventral Surface",-0.2917,-8.2481,2.5072
+"Ventral Surface",-6.6908,3.8479,32.4769
+"Ventral Surface",-0.4105,-13.0135,7.6101
+"Ventral Surface",-6.3575,-2.5635,36.361
+"Ventral Surface",-4.0256,3.7237,21.5323
+"Ventral Surface",-2.233,-7.8443,14.4815
+"Ventral Surface",-1.0973,7.2799,10.7749
+"Ventral Surface",-4.4903,8.1547,27.2003
+"Ventral Surface",-2.5474,7.9817,17.8024
+"Ventral Surface",-4.1651,-6.5978,24.2942
+"Ventral Surface",-7.167,0.9423,34.4813
+"Ventral Surface",-3.7902,-11.2419,33.3083
+"Ventral Surface",-6.2268,-3.1086,34.1806
+"Ventral Surface",-0.9025,6.5909,8.0739
+"Ventral Surface",-2.7631,-5.6489,16.2933
+"Ventral Surface",-0.6922,-14.4284,10.5477
+"Ventral Surface",-5.2257,-7.7204,31.8215
+"Ventral Surface",-3.9724,-10.8074,27.458
+"Ventral Surface",-3.5614,-1.1276,19.6453
+"Ventral Surface",-1.2726,3.2361,8.5563
+"Ventral Surface",-5.6679,-0.854,26.4259
+"Ventral Surface",-1.4548,-14.206,15.9874
+"Ventral Surface",-2.3209,6.7401,16.495
+"Ventral Surface",-1.517,4.619,10.9433
+"Ventral Surface",-3.9261,-2.9628,21.8916
+"Ventral Surface",-1.7897,5.0409,13.5086
+"Ventral Surface",-4.7732,8.3106,29.9002
+"Ventral Surface",-1.335,-5.786,8.7483
+"Ventral Surface",-0.5812,8.1999,5.2522
+"Ventral Surface",-5.5706,-5.7087,36.0784
+"Ventral Surface",-0.5831,6.1581,3.507
+"Ventral Surface",-4.9425,-7.9504,29.4777
+"Dorsal Surface",-1.0993,-3.241,34.7917
+"Dorsal Surface",0.6064,8.2793,4.6213
+"Dorsal Surface",1.1725,0.0983,30.066
+"Dorsal Surface",-3.8021,9.3843,34.6401
+"Dorsal Surface",2.9974,-7.1771,20.585
+"Dorsal Surface",2.1427,3.6125,6.8457
+"Dorsal Surface",2.8478,-8.8235,17.6521
+"Dorsal Surface",2.3846,-2.4337,26.1317
+"Dorsal Surface",-2.8508,4.4966,37.1714
+"Dorsal Surface",0.8402,-5.5885,30.1773
+"Dorsal Surface",-0.8572,-9.1682,32.597
+"Dorsal Surface",0.8141,-14.2975,10.4339
+"Dorsal Surface",-2.8148,0.4842,37.7803
+"Dorsal Surface",-1.8285,0.6255,36.1387
+"Dorsal Surface",-1.8654,6.1253,31.1083
+"Dorsal Surface",-0.2307,8.2886,13.0823
+"Dorsal Surface",-0.8228,6.5862,18.3896
+"Dorsal Surface",2.8111,-5.63,23.0234
+"Dorsal Surface",2.2595,-7.7892,24.2735
+"Dorsal Surface",-0.6301,-0.2904,34.0059
+"Dorsal Surface",0.5184,-1.1277,31.574
+"Dorsal Surface",-2.8937,2.0381,37.7225
+"Dorsal Surface",-0.6298,-11.4554,23.7882
+"Dorsal Surface",3.5827,-0.5303,14.7436
+"Dorsal Surface",-2.7863,7.2804,29.8378
+"Dorsal Surface",3.2058,2.4884,15.1548
+"Dorsal Surface",-1.5932,5.9611,24.1998
+"Dorsal Surface",3.3148,-5.7969,17.45
+"Dorsal Surface",2.7217,4.8829,12.635
+"Dorsal Surface",2.5623,-8.8543,11.7868
+"Dorsal Surface",1.2145,0.998,25.7165
+"Dorsal Surface",1.9765,-0.3974,27.1318
+"Dorsal Surface",-2.9718,-0.8229,38.0598
+"Dorsal Surface",1.4724,-11.8293,9.4051
+"Dorsal Surface",2.9038,1.0408,9.2967
+"Dorsal Surface",0.4642,1.9244,31.3763
+"Dorsal Surface",0.857,2.6535,20.6942
+"Dorsal Surface",-2.3887,-5.9844,36.6326
+"Dorsal Surface",-1.8429,3.0454,35.8247
+"Dorsal Surface",-1.4591,-12.9978,22.3806
+"Dorsal Surface",-3.8446,8.9523,31.29
+"Dorsal Surface",2.1655,7.2586,9.9458
+"Dorsal Surface",1.4689,1.015,22.9024
+"Dorsal Surface",-0.8171,-9.8935,29.8532
+"Dorsal Surface",-3.4065,-6.2894,38.1744
+"Dorsal Surface",-0.3138,-14.1016,17.0733
+"Dorsal Surface",1.5407,-1.8603,28.9928
+"Dorsal Surface",-1.6304,4.236,35.196
+"Dorsal Surface",1.6759,-11.245,18.0547
+"Dorsal Surface",1.6743,-4.0862,28.2691
+"Dorsal Surface",2.1016,-9.4778,21.0496
+"Dorsal Surface",-0.3004,-2.1866,33.3239
+"Dorsal Surface",-1.0037,4.9563,32.0849
+"Dorsal Surface",-2.3798,-11.5102,29.3954
+"Dorsal Surface",-1.557,-1.0542,35.7464
+"Dorsal Surface",-2.5941,8.4972,21.7918
+"Dorsal Surface",2.4878,0.5265,20.4852
+"Dorsal Surface",-1.5345,6.7386,21.2505
+"Dorsal Surface",-0.3025,-6.7688,32.5046
+"Dorsal Surface",-2.0827,-12.324,25.733
+"Dorsal Surface",1.0864,9.459,7.5484
+"Dorsal Surface",-1.8516,8.4499,18.6963
+"Dorsal Surface",1.7843,-12.2733,12.365
+"Dorsal Surface",-0.7427,4.2898,25.5513
+"Dorsal Surface",1.7587,-0.9303,4.4443
+"Dorsal Surface",3.4728,-3.8958,14.5653
+"Dorsal Surface",0.0617,2.7261,27.163
+"Dorsal Surface",-0.4834,4.5629,21.7955
+"Dorsal Surface",3.5774,-2.6225,17.5248
+"Dorsal Surface",1.1243,-12.8281,15.6219
+"Dorsal Surface",1.4624,4.5019,15.2752
+"Dorsal Surface",2.8963,-2.5063,9.0625
+"Dorsal Surface",0.3736,4.1399,1.674
+"Dorsal Surface",1.2575,6.9031,12.7165
+"Dorsal Surface",-1.6086,5.525,34.7624
+"Dorsal Surface",-0.1309,-4.4467,32.6781
+"Dorsal Surface",2.4811,-10.4906,14.7587
+"Dorsal Surface",-3.0071,3.3189,37.6743
+"Dorsal Surface",2.6211,-6.0148,9.0818
+"Dorsal Surface",0.0037,0.7746,32.6565
+"Dorsal Surface",0.174,-3.5798,0.4865
+"Dorsal Surface",-0.8397,-10.6377,26.8466
+"Dorsal Surface",-3.0093,5.7273,37.0491
+"Dorsal Surface",3.5903,0.1804,17.7011
+"Dorsal Surface",1.3639,-9.9623,6.7522
+"Dorsal Surface",0.2966,4.4904,18.3729
+"Dorsal Surface",3.0666,-7.3403,14.5089
+"Dorsal Surface",1.0306,-1.3743,2.373
+"Dorsal Surface",3.4206,-1.6253,20.6344
+"Dorsal Surface",3.3503,-4.2796,20.2755
+"Dorsal Surface",0.3745,-9.1819,2.9937
+"Dorsal Surface",0.6174,6.0919,3.1961
+"Dorsal Surface",-3.2495,8.5341,24.6597
+"Dorsal Surface",0.8378,-9.7653,24.0949
+"Dorsal Surface",-0.9574,4.3844,29.0328
+"Dorsal Surface",2.2746,-3.4673,6.5001
+"Dorsal Surface",-2.545,7.0955,26.409
+"Dorsal Surface",0.2765,-0.878,0.5324
+"Dorsal Surface",0.7723,9.4592,10.3847
+"Dorsal Surface",0.8066,-6.3307,2.7697
+"Dorsal Surface",3.0031,-3.0826,23.2923
+"Dorsal Surface",0.5394,-10.8345,4.7033
+"Dorsal Surface",0.7483,-3.7129,1.8953
+"Dorsal Surface",0.7394,-3.2143,30.8495
+"Dorsal Surface",-1.194,-5.4209,34.6882
+"Dorsal Surface",2.3713,0.1375,6.6415
+"Dorsal Surface",0.2623,2.7229,23.9296
+"Dorsal Surface",1.5185,3.0553,4.4472
+"Dorsal Surface",0.3447,1.2585,0.8596
+"Dorsal Surface",1.6676,6.6751,7.01
+"Dorsal Surface",1.1914,-7.8556,4.5986
+"Dorsal Surface",-0.1596,-12.8446,19.2606
+"Dorsal Surface",-2.3811,-11.0173,33.8896
+"Dorsal Surface",-3.6422,8.3424,28.0381
+"Dorsal Surface",-0.4389,3.7658,32.9873
+"Dorsal Surface",-1.5875,-7.8255,34.6673
+"Dorsal Surface",1.0928,1.5375,2.7017
+"Dorsal Surface",3.3505,-1.5727,11.8383
+"Dorsal Surface",2.091,-9.0637,9.0634
+"Dorsal Surface",1.4953,-4.3231,4.0746
+"Dorsal Surface",0.4879,-11.2477,21.0893
+"Dorsal Surface",3.2783,1.8985,12.1611
+"Dorsal Surface",-0.6388,2.5109,33.7112
+"Dorsal Surface",-3.0454,-2.5649,38.1202
+"Dorsal Surface",2.5807,-0.7154,23.8528
+"Dorsal Surface",0.7676,-8.8817,27.1449
+"Dorsal Surface",-1.2798,1.5485,35.0727
+"Dorsal Surface",-3.3919,-4.0801,38.5139
+"Dorsal Surface",-2.1018,-2.1832,36.6355
+"Dorsal Surface",-3.0971,8.2138,36.185
+"Dorsal Surface",1.668,-6.6378,27.3957
+"Dorsal Surface",-0.1209,3.1183,30.2355
+"Dorsal Surface",3.1239,-5.2005,11.722
+"Dorsal Surface",-2.6255,7.9869,33.0417
+"Dorsal Surface",-2.9776,7.0108,36.5435
+"Dorsal Surface",2.3443,-4.8535,25.652
+"Dorsal Surface",-0.0432,6.4236,15.5379
+"Dorsal Surface",1.9573,2.3651,17.824
+"Dorsal Surface",0.1749,-6.3959,1.2008
+"Dorsal Surface",0.5238,-7.9226,30.0319
+"Dorsal Surface",1.931,-6.671,6.5
+"Dorsal Surface",2.6411,4.3951,9.641
+"Dorsal Surface",-2.7639,-8.6134,36.3771
+"Dorsal Surface",-1.7232,6.8541,34.0134
+"Dorsal Surface",0.8744,1.3393,28.6323
+"Dorsal Surface",-2.1759,-4.0328,36.5751
+"Dorsal Surface",0.2299,-14.7194,13.6113
+"Dorsal Surface",0.673,-12.763,7.1439
+"Dorsal Surface",-1.7716,5.7155,27.7992
+"Dorsal Surface",-1.8246,8.2472,15.665
