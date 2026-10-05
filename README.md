@@ -1,2 +1,61 @@
-# Hemisphere-dataset
-Repository containing all data and code from the mechanical flaking experiments involving the Hemisphere cores
+# **Hemisphere data set**
+
+## **General Information**
+
+**Authors:**:
+
+- Guillermo Busto-Pérez $`^{1,2,3}`$  
+- Shannon Patrick McPherron $`^{1}`$
+
+$`^1`$ Departament of Human Origins, Max Planck Institute for
+Evolutionary Anthropology, Leipzig, Germany. Email:
+<guillermo.willbustos@gmail.com>;  
+$`^2`$ Institut Català de Paleoecologia Humana i Evolució Social
+(IPHES-CERCA), Zona Educacional 4, Campus Sescelades URV (Edifici W3),
+43007 Tarragona, Spain.  
+$`^3`$ Universitat Rovira i Virgili, Departament d’Història i Història
+de l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
+
+**Corresponding Author**:
+
+- Guillermo Bustos-Pérez  
+- <guillermo.willbustos@gmail.com>  
+- ORCID: 0000-0002-1089-818X
+
+## **Description**
+
+<div align="justify">
+
+**Dataset language:** english
+
+**Abstract**
+
+The Hemisphere repository is introduced as a comprehensive collection of
+data generated through mechanical flaking experiments. It compiles
+multiple data formats, including 3D meshes obtained through scanning,
+coordinate files produced by landmarking each flake, and three
+accompanying data tables that contain basic experimental information,
+manually recorded measurements, and digitally extracted variables
+derived from the landmarks. The repository also provides the code and
+functions used to compute these digital variables. Many of these
+digitally calculated variables correspond to standard metrics in lithic
+analysis, while others have been difficult to implement in practice due
+to the challenges of manual recording. Beyond its relevance for studies
+of flake formation and the relationships among flake features, the
+repository offers a framework in which landmarks and extraction code
+produce high‑precision measurements. This contributes directly to
+expanding and scaling the extraction of lithic attributes and improving
+the reproducibility of lithic analysis.
+
+## **Access information**
+
+**License:**  
+The following data and code is publish under a Non Commercial 4.0
+International (CC BY-NC 4.0) license. For more details, see the
+[**License**](License.md) file.
+
+## **Structure of the repository**
+
+## **Description of the variables**
+
+</div>
