@@ -105,6 +105,33 @@ reproducible analysis.
 
  
 
+## **Manually recorded data variables.**
+
+- **Platform depth (PD).** Measured with a digital caliper (precision of
+  0.01 mm) from the point of percussion to the exterior surface of the
+  platform immediate opposite.
+
+- **Platform width (PW).** Measured with a digital caliper (precision of
+  0.01 mm) from one lateral extremity of the platform edge to the other.
+
+- **Flake length.** Measured with a digital caliper (precision of
+  0.01 mm) from the point of percussion to the most distal point on the
+  flake edge.
+
+- **Flake width.** Measured with a digital caliper (precision of
+  0.01 mm) at the midpoint of the length axis of the flake and
+  perpendicular to it.
+
+- **Flake thickness.** Measured with a digital caliper (precision of
+  0.01 mm) at the midpoint of the length axis of the flake.
+
+- **Maximum flake thickness.** Measured with a digital caliper
+  (precision of 0.01 mm) at any point of the flake.
+
+- **Flake mass.** Measured with a digital scale (precision of 0.01 g).
+
+ 
+
 ## **Extended description of the extracted digital variables**
 
 - **Platform width.** Linear distance in mm from landmark 2 (left
