@@ -75,6 +75,10 @@ reproducible analysis.
 
  
 
+![](images/repository_structure.png)
+
+ 
+
 ## **Extended description of the extracted digital variables**
 
 - **Platform width.** Linear distance in mm from landmark 2 (left
@@ -86,5 +90,18 @@ reproducible analysis.
   formed by platform width (from landmark 2 to landmark 3). This
   perpendicular line intersects the closest point on the exterior
   platform curve, which has been resampled to 300 equidistant landmarks.
+
+- **Maximum platform depth.** Greatest perpendicular distance (relative
+  to platform width) between the interior platform curves and the
+  exterior platform curve. Both the interior curves and the exterior
+  platform curve are resampled to 300 equidistant points.
+
+- **Box platform depth.** Identifies the most distant point on the
+  exterior platform curve and extends the platform‑depth vector
+  accordingly. The platform‑depth vector, which is perpendicular to
+  platform width, is then extended until it forms a 90º angle with this
+  selected exterior‑curve point. The new length of platform depth,
+  measured from the point of percussion to the extended point is
+  calculated.
 
 </div>
