@@ -160,6 +160,10 @@ reproducible analysis.
   provide a measurement of platform size that is independent of platform
   topography and captures the overall extent of the platform surface.
 
+  - Index of landmarks used: 4 to 43.  
+  - Function:
+    [platform-perimeter](Repository-Data/r-python%20functions/platform-perimeter.R)
+
 - **Fracture angle.** calculated by deriving two vectors from the
   landmark configuration, each obtained through a PCA regression on its
   respective set of landmarks. One vector is computed from the
