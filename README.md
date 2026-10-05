@@ -56,6 +56,16 @@ International (CC BY-NC 4.0) license. For more details, see the
 
 ## **Structure of the repository**
 
-## **Description of the variables**
+## **Description of the extracted digital variables**
+
+- **Platform width.** Linear distance in mm from landmark 2 (left
+  lateral of the platform) to landmark 3 (right lateral of the
+  platform). Landmarks 2 and 3 are used.
+
+- Platform depth. Linear distance originating at the point of percussion
+  (landmark 1) and extending perpendicular to the vector formed by
+  platform width (from landmark 2 to landmark 3). This perpendicular
+  line intersects the closest point on the exterior platform curve,
+  which has been resampled to 300 equidistant landmarks.
 
 </div>
