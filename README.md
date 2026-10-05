@@ -92,12 +92,12 @@ reproducible analysis.
     is named according to the flake ID, providing a consistent link
     between the 3D geometry and the associated landmark data.
 
-4)  The [r-python](flakes_3D_plys/r-python%20functions) functions folder
+4)  The [r_python](flakes_3D_plys/r_python%20functions) functions folder
     stores all R and Python (in their respective language format files)
     routines used to compute the digital variables derived from the 3D
     landmarks.
 
-5)  Folder [r-visualizations](flakes_3D_plys/r-python%20functions)
+5)  Folder [r_visualizations](flakes_3D_plys/r_python%20functions)
     contains R code used to generate Rvcg visualizations of the
     digitized landmarks and the computed variables. These scripts
     support graphical inspection of landmark placement, surface
