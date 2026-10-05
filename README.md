@@ -171,20 +171,31 @@ reproducible analysis.
   The angle formed at the intersection of these PCA‑derived vectors
   provides the fracture angle.
 
-- **• Bilateral Platform Angle (BPA).** A modified version of the
-  original proposal(Pop et al. 2017), it is calculated using three
-  vectors derived from the landmark configuration. The first corresponds
-  to platform depth and originates at the point of percussion. The
-  second vector extends from the left platform landmark to the tenth
-  landmark along the left side of the edge, and the third extends from
-  the right platform landmark to the tenth landmark along the right side
-  of the edge. BPA is defined as the average of the angles formed
-  between the platform‑depth vector and each of the two edge vectors.
+  - Index of landmarks used: 4 to 43, and 44 to 143.  
+  - Function:
+    [fracture-angle](Repository-Data/r-python%20functions/fracture-angle.R)
+
+- **Bilateral Platform Angle (BPA).** A modified version of the original
+  proposal(Pop et al. 2017), it is calculated using three vectors
+  derived from the landmark configuration. The first corresponds to
+  platform depth and originates at the point of percussion. The second
+  vector extends from the left platform landmark to the tenth landmark
+  along the left side of the edge, and the third extends from the right
+  platform landmark to the tenth landmark along the right side of the
+  edge. BPA is defined as the average of the angles formed between the
+  platform‑depth vector and each of the two edge vectors.
+
+  - Index of landmarks used: 1, 2, 3; 14 to 33; and 53 and 134.  
+  - Function: [bpa](Repository-Data/r-python%20functions/bpa.R)
 
 - **Edge length.** Calculated as the sum of the linear distances between
   each pair of consecutive landmarks that define the edge curve. This
   produces a continuous measurement of edge extent based directly on the
   ordered 3D landmark sequence.
+
+  - Index of landmarks used: 44 to 143.  
+  - Function:
+    [edge_length](Repository-Data/r-python%20functions/edge_length.R)
 
 - **Mean absolute curvature (MAC) of the edge.** Calculated by first
   fitting a best‑fit PCA 3D regression line to the edge landmarks. For
@@ -197,17 +208,29 @@ reproducible analysis.
   edge is, offering a rotation‑invariant descriptor of overall edge
   curvature.
 
+  - Index of landmarks used: 44 to 143.  
+  - Function:
+    [edge-mean-absolute-curvature](Repository-Data/r-python%20functions/edge-mean-absolute-curvature.R)
+
 - **Flake perimeter.** Computed by projecting all perimeter landmarks
   (edge curve and exterior platform curve) onto a best‑fit 2D plane
   derived from an SVD regression of the 3D coordinates. The projected
   points form a closed polygon whose area is calculated using the
   shoelace algorithm.
 
+  - Index of landmarks used:14 to 33, and 44 to 143.  
+  - Function:
+    [flake-perimeter](Repository-Data/r-python%20functions/flake-perimeter.R)
+
 - **Long-axis length.** Linear distance from the point of percussion to
   the furthest landmark along the edge curve. The edge is first
   resampled to 600 evenly spaced landmarks, and the maximum distance
   between landmark 1 and any of these resampled edge points is taken as
   the long‑axis length.
+
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 - **Axial length.** Defined as the linear distance from the point of
   percussion to the edge landmark that lies perpendicular to the
@@ -216,11 +239,19 @@ reproducible analysis.
   length corresponds to the intersection between this perpendicular line
   and the closest point on the resampled edge curve.
 
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+
 - **Box length.** Defined by extending the axial‑length vector
   (perpendicular to the platform width vector) until it reaches a point
   that forms a 90º angle with the distal long‑axis point. The resulting
   measurement corresponds to the linear distance between the point of
   percussion and this extended intersection point.
+
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 - **Long-axis width**. A perpendicular line is defined at the midpoint
   of the long-axis vector, and the two edge landmarks it intersects
@@ -228,13 +259,25 @@ reproducible analysis.
   identified. Long‑axis width is the linear distance between these two
   intersection points.
 
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+
 - **Axial width.** Uses the same procedure than the long-axis width, but
   taking as a reference the axial length to generate the midpoint and
   corresponding perpendicular line.
 
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+
 - **Box width.** Uses the same procedure than the long-axis width, but
   taking as a reference the box length to generate the midpoint and
   corresponding perpendicular line.
+
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 - **Mean thickness.** Derived from the landmarks, it is calculated by
   pairing each dorsal‑surface landmark with its closest ventral‑surface
@@ -242,22 +285,44 @@ reproducible analysis.
   procedure yields 150 thickness values, and mean thickness corresponds
   to the average of these paired distances.
 
+  - Index of landmarks used: 244 to 393; and 394 and 543.  
+  - Function:
+    [mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+
 - **Maximum thickness.** Among the previously calculated 150 paired
   distances, maximum thickness corresponds to the largest value,
   representing the point of greatest dorsal–ventral separation across
   the flake.
 
+- Index of landmarks used: 244 to 393; and 394 and 543.  
+
+- Function:
+  [mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+
 - **Long-axis thickness.** Selects the closest dorsal ventral landmarks
   at the midpoint of the long-axis length, and calculates the distance
   between both of them.
+
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 - **Axial thickness**. Selects the closest dorsal ventral landmarks at
   the midpoint of the axial length, and calculates the distance between
   both of them.
 
+- Index of landmarks used: 1, 2, 3; and 53 and 134.  
+
+- Function:
+  [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+
 - **Box thickness.** Selects the closest dorsal ventral landmarks at the
   midpoint of the box length, and calculates the distance between both
   of them.
+
+  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
+  - Function:
+    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 - **Platform surface area.** Uses the platform‑surface landmarks to
   reconstruct topography and calculate the surface area enclosed by the
@@ -269,12 +334,26 @@ reproducible analysis.
   filtered mesh represents the platform surface area, incorporating the
   local topography captured by the platform surface landmarks.
 
+  - Index of landmarks used: 4 to 43; and 144 to 243  
+  - Function: [surface area platform dorsal
+    ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+
 - **Surface area of the dorsal side**. Uses the same procedure as for
   platform surface area, but using the landmarks corresponding to the
   dorsal surface and flake edge.
 
+- Index of landmarks used: 14 to 33; and 394 to 543  
+
+- Function: [surface area platform dorsal
+  ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+
 - **Surface area of the ventral side.** Uses the same procedure as for
   platform surface area, but using the landmarks corresponding to the
   ventral surface and flake edge.
+
+- Index of landmarks used: 4 to 14, 34 to 43; and 244 to 393.  
+
+- Function: [surface area platform dorsal
+  ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
 
 </div>
