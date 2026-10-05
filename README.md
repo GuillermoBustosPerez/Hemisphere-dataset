@@ -121,7 +121,7 @@ reproducible analysis.
   perpendicular line intersects the closest point on the exterior
   platform curve, which has been resampled to 300 equidistant landmarks.
 
-  - Index of landmarks used: 1, and 14 to 33.  
+  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
   - Function:
     [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
@@ -129,6 +129,10 @@ reproducible analysis.
   to platform width) between the interior platform curves and the
   exterior platform curve. Both the interior curves and the exterior
   platform curve are resampled to 300 equidistant points.
+
+  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
+  - Function:
+    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
 - **Box platform depth.** Identifies the most distant point on the
   exterior platform curve and extends the platform‑depth vector
@@ -138,9 +142,16 @@ reproducible analysis.
   measured from the point of percussion to the extended point is
   calculated.
 
+  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
+  - Function:
+    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+
 - **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**.
   Calculated as the angle formed by the point of percussion (landmark 1)
   and the two platform lateral landmarks (landmarks 2 and 3).
+
+  - Index of landmarks used: 1, 2 and 3.  
+  - Function: [psia](Repository-Data/r-python%20functions/psia.R)
 
 - **Platform perimeter.** Calculated as the area enclosed by the convex
   hull defined by the three platform curve segments, which include the
