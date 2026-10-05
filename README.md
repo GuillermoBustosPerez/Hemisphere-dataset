@@ -121,6 +121,10 @@ reproducible analysis.
   perpendicular line intersects the closest point on the exterior
   platform curve, which has been resampled to 300 equidistant landmarks.
 
+  - Index of landmarks used: 1, and 14 to 33.  
+  - Function:
+    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+
 - **Maximum platform depth.** Greatest perpendicular distance (relative
   to platform width) between the interior platform curves and the
   exterior platform curve. Both the interior curves and the exterior
