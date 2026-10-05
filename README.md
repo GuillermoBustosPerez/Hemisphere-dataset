@@ -54,18 +54,37 @@ The following data and code is publish under a Non Commercial 4.0
 International (CC BY-NC 4.0) license. For more details, see the
 [**License**](License.md) file.
 
+ 
+
 ## **Structure of the repository**
 
-## **Description of the extracted digital variables**
+The repository is organized into [five main folders](Repository-Data),
+each grouping related components of the workflow in a clear and
+functional layout. Together, these folders separate landmark data,
+surface‑mesh routines, processing scripts, and output files, creating an
+orderly framework for managing the repository contents and supporting
+reproducible analysis.
+
+1)  The Tables folder contains three tabular datasets.
+    “Hemi_manual_data.csv” stores only manually recorded measurements,
+    while Hemi_digital_data.csv contains exclusively digitally extracted
+    variables. “Hemi_unified_data.csv” integrates both sources into a
+    single table, providing a consolidated dataset for downstream data
+    processing. The scanns_metadata contains all information relative to
+    scan quality.
+
+ 
+
+## **Extended description of the extracted digital variables**
 
 - **Platform width.** Linear distance in mm from landmark 2 (left
   lateral of the platform) to landmark 3 (right lateral of the
   platform). Landmarks 2 and 3 are used.
 
-- Platform depth. Linear distance originating at the point of percussion
-  (landmark 1) and extending perpendicular to the vector formed by
-  platform width (from landmark 2 to landmark 3). This perpendicular
-  line intersects the closest point on the exterior platform curve,
-  which has been resampled to 300 equidistant landmarks.
+- **Platform depth.** Linear distance originating at the point of
+  percussion (landmark 1) and extending perpendicular to the vector
+  formed by platform width (from landmark 2 to landmark 3). This
+  perpendicular line intersects the closest point on the exterior
+  platform curve, which has been resampled to 300 equidistant landmarks.
 
 </div>
