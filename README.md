@@ -109,7 +109,11 @@ reproducible analysis.
 
 - **Platform width.** Linear distance in mm from landmark 2 (left
   lateral of the platform) to landmark 3 (right lateral of the
-  platform). Landmarks 2 and 3 are used.
+  platform).
+
+  - Index of landmarks used: 2 and 3.  
+  - Function:
+    [pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
 
 - **Platform depth.** Linear distance originating at the point of
   percussion (landmark 1) and extending perpendicular to the vector
