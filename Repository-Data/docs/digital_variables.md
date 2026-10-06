@@ -32,92 +32,146 @@ the platform) to landmark 3 (right lateral of the platform).
 **Index of landmarks used:** 2 and 3.  
 **Name of landmarks used:**
 
-- Left platform side.
+- Left platform side.  
 - Right platform side.
 
 **Function:**
 [pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
 
-## **Platform depth.**
+### **Platform depth.**
 
 **Description.** Linear distance originating at the point of percussion
 (landmark 1) and extending perpendicular to the vector formed by
 platform width (from landmark 2 to landmark 3). This perpendicular line
 intersects the closest point on the exterior platform curve, which has
-been resampled to 300 equidistant landmarks. **Units**: mm. **Index of
-landmarks used**: 1, 2, 3 and 14 to 33.  
+been resampled to 300 equidistant landmarks.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3 and 14 to 33.  
 **Names of landmarks used**:
 
 - Point of percussion.  
-- Left platform side.
+- Left platform side.  
 - Right platform side.  
 - Exterior platform curve.
 
 **Function**:
 [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
-- **Maximum platform depth.** Greatest perpendicular distance (relative
-  to platform width) between the interior platform curves and the
-  exterior platform curve. Both the interior curves and the exterior
-  platform curve are resampled to 300 equidistant points.
+### **Maximum platform depth.**
 
-  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
-  - Function:
-    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+**Description.** Greatest perpendicular distance (relative to platform
+width) between the interior platform curves and the exterior platform
+curve. Both the interior curves and the exterior platform curve are
+resampled to 300 equidistant points.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3 and 14 to 33.
 
-- **Box platform depth.** Identifies the most distant point on the
-  exterior platform curve and extends the platform‑depth vector
-  accordingly. The platform‑depth vector, which is perpendicular to
-  platform width, is then extended until it forms a 90º angle with this
-  selected exterior‑curve point. The new length of platform depth,
-  measured from the point of percussion to the extended point is
-  calculated.
+**Names of landmarks used**:
 
-  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
-  - Function:
-    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Exterior platform curve.
 
-- **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**.
-  Calculated as the angle formed by the point of percussion (landmark 1)
-  and the two platform lateral landmarks (landmarks 2 and 3).
+**Function**:
+[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
-  - Index of landmarks used: 1, 2 and 3.  
-  - Function: [psia](Repository-Data/r-python%20functions/psia.R)
+### **Box platform depth.**
 
-- **Platform perimeter.** Calculated as the area enclosed by the convex
-  hull defined by the three platform curve segments, which include the
-  left interior curve, the right interior curve, and the exterior
-  platform curve. This approach uses the full perimeter geometry to
-  provide a measurement of platform size that is independent of platform
-  topography and captures the overall extent of the platform surface.
+**Description.** Identifies the most distant point on the exterior
+platform curve and extends the platform‑depth vector accordingly. The
+platform‑depth vector, which is perpendicular to platform width, is then
+extended until it forms a 90º angle with this selected exterior‑curve
+point. The new length of platform depth, measured from the point of
+percussion to the extended point is calculated.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3 and 14 to 33.
 
-  - Index of landmarks used: 4 to 43.  
-  - Function:
-    [platform-perimeter](Repository-Data/r-python%20functions/platform-perimeter.R)
+**Names of landmarks used**:
 
-- **Fracture angle.** calculated by deriving two vectors from the
-  landmark configuration, each obtained through a PCA regression on its
-  respective set of landmarks. One vector is computed from the
-  platform‑perimeter landmarks, and the second from the edge landmarks.
-  The angle formed at the intersection of these PCA‑derived vectors
-  provides the fracture angle.
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Exterior platform curve.
 
-  - Index of landmarks used: 4 to 43, and 44 to 143.  
-  - Function:
-    [fracture-angle](Repository-Data/r-python%20functions/fracture-angle.R)
+**Function**:
+[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
-- **Bilateral Platform Angle (BPA).** A modified version of the original
-  proposal(Pop et al. 2017), it is calculated using three vectors
-  derived from the landmark configuration. The first corresponds to
-  platform depth and originates at the point of percussion. The second
-  vector extends from the left platform landmark to the tenth landmark
-  along the left side of the edge, and the third extends from the right
-  platform landmark to the tenth landmark along the right side of the
-  edge. BPA is defined as the average of the angles formed between the
-  platform‑depth vector and each of the two edge vectors.
+### **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**.
 
-  - Index of landmarks used: 1, 2, 3; 14 to 33; and 53 and 134.  
-  - Function: [bpa](Repository-Data/r-python%20functions/bpa.R)
+**Description.** Calculated as the angle formed by the point of
+percussion (landmark 1) and the two platform lateral landmarks
+(landmarks 2 and 3).  
+**Units**: degrees. **Index of landmarks used**: 1, 2 and 3.  
+**Names of landmarks used**:
+
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.
+
+**Function**: [psia](Repository-Data/r-python%20functions/psia.R)
+
+### **Platform perimeter.**
+
+**Description.** Calculated as the area enclosed by the convex hull
+defined by the three platform curve segments, which include the left
+interior curve, the right interior curve, and the exterior platform
+curve. This approach uses the full perimeter geometry to provide a
+measurement of platform size that is independent of platform topography
+and captures the overall extent of the platform surface.  
+**Units**: $$mm^2$$.  
+**Index of landmarks used**: used: 4 to 43.
+
+**Names of landmarks used**:
+
+- Left interior platform curve.  
+- Exterior platform curve.  
+- Right interior platform curve.
+
+**Function**:
+[platform-perimeter](Repository-Data/r-python%20functions/platform-perimeter.R)
+
+### **Fracture angle.**
+
+**Description.** Calculated by deriving two vectors from the landmark
+configuration, each obtained through a PCA regression on its respective
+set of landmarks. One vector is computed from the platform‑perimeter
+landmarks, and the second from the edge landmarks. The angle formed at
+the intersection of these PCA‑derived vectors provides the fracture
+angle.  
+**Units**: degrees.  
+**Index of landmarks used**: 4 to 43, and 44 to 143.  
+**Names of landmarks used**:
+
+- Left interior platform curve.  
+- Exterior platform curve.  
+- Right interior platform curve.  
+- Flake edge.
+
+**Function**:
+[fracture-angle](Repository-Data/r-python%20functions/fracture-angle.R)
+
+### **Bilateral Platform Angle (BPA).**
+
+**Description.** **Units**: **Index of landmarks used**:
+
+**Names of landmarks used**:
+
+**Function**:
+
+A modified version of the original proposal(Pop et al. 2017), it is
+calculated using three vectors derived from the landmark configuration.
+The first corresponds to platform depth and originates at the point of
+percussion. The second vector extends from the left platform landmark to
+the tenth landmark along the left side of the edge, and the third
+extends from the right platform landmark to the tenth landmark along the
+right side of the edge. BPA is defined as the average of the angles
+formed between the platform‑depth vector and each of the two edge
+vectors.
+
+- Index of landmarks used: 1, 2, 3; 14 to 33; and 53 and 134.  
+
+- Function: [bpa](Repository-Data/r-python%20functions/bpa.R)
 
 - **Edge length.** Calculated as the sum of the linear distances between
   each pair of consecutive landmarks that define the edge curve. This
