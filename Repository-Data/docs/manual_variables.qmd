@@ -18,7 +18,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   * guillermo.willbustos@gmail.com   
   * ORCID: 0000-0002-1089-818X     
   
-## **Manually recorded data variables.**    
+## **Manually recorded variables.**    
 
 ### **Platform depth (PD).** 
 
@@ -26,16 +26,46 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Units:** mm.  
 **References**: 
 
+### **Platform width (PW).**    
+**Description.** Measured with a digital caliper (precision of 0.01 mm) from one lateral extremity of the platform edge to the other.   
+**Units:** mm.  
+**References**: 
 
-* **Platform width (PW).** Measured with a digital caliper (precision of 0.01 mm) from one lateral extremity of the platform edge to the other.   
+### **Flake length.**   
+**Description.** Measured with a digital caliper (precision of 0.01 mm) from the point of percussion to the most distal point on the flake edge.     
+**Units:** mm.  
+**References**:  
 
-* **Flake length.** Measured with a digital caliper (precision of 0.01 mm) from the point of percussion to the most distal point on the flake edge.   
+### **Flake width.**   
+**Description.** Measured with a digital caliper (precision of 0.01 mm) at the midpoint of the length axis of the flake and perpendicular to it.   
+**Units:** mm.   
+**References**:
 
-* **Flake width.** Measured with a digital caliper (precision of 0.01 mm) at the midpoint of the length axis of the flake and perpendicular to it.   
+### **Flake thickness.**     
+**Description.** Measured with a digital caliper (precision of 0.01 mm) at the midpoint of the length axis of the flake.     
+**Units:** mm.   
+**References**:
 
-* **Flake thickness.** Measured with a digital caliper (precision of 0.01 mm) at the midpoint of the length axis of the flake.   
+### **Maximum flake thickness.**    
+**Description.** Measured with a digital caliper (precision of 0.01 mm) at any point of the flake.  
+**Units:** mm.   
+**References**:
 
-* **Maximum flake thickness.** Measured with a digital caliper (precision of 0.01 mm) at any point of the flake.   
+### **Flake mass.**    
+**Description.** Measured with a digital scale (precision of 0.01 g).    
+**Units:** g.  
+**References**:  
 
-* **Flake mass.** Measured with a digital scale (precision of 0.01 g).   
-  
+### **Force of detachment**   
+**Description.** Force required for the detachment of the flake. Measured in lbf by a load cell during percussion.    
+**Units:** lbf.   
+**References**:  
+
+### **Angle of blow (AOB).**   
+**Description.** Parameter fixed by the 3D‑printed core holder and takes one of two values, 0º or 20º, reflecting the controlled variation in striking angle implemented during the experiments.   
+**Units:** degrees.   
+**References**:  
+
+\ 
+
+### **References**   
