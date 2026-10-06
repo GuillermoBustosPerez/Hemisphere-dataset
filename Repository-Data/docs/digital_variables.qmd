@@ -46,7 +46,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.   
   - Exterior platform curve.   
 
-**Function**: [pd-digital](Repository-Data/r-python functions/pd-digital.R)  
+**Function**: [pd-digital](../r-python functions/pd-digital.R)  
 
 ### **Maximum platform depth.**    
 
@@ -61,7 +61,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.   
   - Exterior platform curve.   
 
-**Function**: [pd-digital](Repository-Data/r-python functions/pd-digital.R)     
+**Function**: [pd-digital](../r-python functions/pd-digital.R)     
 
 ### **Box platform depth.**    
 
@@ -76,7 +76,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.   
   - Exterior platform curve.   
 
-**Function**: [pd-digital](Repository-Data/r-python functions/pd-digital.R)       
+**Function**: [pd-digital](../r-python functions/pd-digital.R)       
 
 ### **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**. 
 
@@ -89,7 +89,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Left platform side.  
   - Right platform side.      
 
-**Function**: [psia](Repository-Data/r-python functions/psia.R)     
+**Function**: [psia](../r-python functions/psia.R)     
 
 ### **Platform perimeter.** 
 
@@ -103,7 +103,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Exterior platform curve.    
   - Right interior platform curve.     
 
-**Function**: [platform-perimeter](Repository-Data/r-python functions/platform-perimeter.R)     
+**Function**: [platform-perimeter](../r-python functions/platform-perimeter.R)     
 
 ### **Fracture angle.**   
 
@@ -117,7 +117,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right interior platform curve.   
   - Flake edge.
 
-**Function**: [fracture-angle](Repository-Data/r-python functions/fracture-angle.R)     
+**Function**: [fracture-angle](../r-python functions/fracture-angle.R)     
 
 ### **Bilateral Platform Angle (BPA).** 
 
@@ -132,7 +132,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.   
   - Flake edge.   
 
-**Function**: [bpa](Repository-Data/r-python functions/bpa.R) 
+**Function**: [bpa](../r-python functions/bpa.R) 
 
 ### **Edge length.**     
 **Description.** Calculated as the sum of the linear distances between each pair of consecutive landmarks that define the edge curve. This produces a continuous measurement of edge extent based directly on the ordered 3D landmark sequence.    
@@ -143,7 +143,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Exterior platform curve. 
   - Flake edge.
 
-**Function**: [edge_length](Repository-Data/r-python functions/edge_length.R)   
+**Function**: [edge_length](../r-python functions/edge_length.R)   
 
 
 ### **Mean absolute curvature (MAC) of the edge.**   
@@ -155,7 +155,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
   - Flake edge.    
 
-**Function**: [edge-mean-absolute-curvature](Repository-Data/r-python functions/edge-mean-absolute-curvature.R)   
+**Function**: [edge-mean-absolute-curvature](../r-python functions/edge-mean-absolute-curvature.R)   
 
 ### **Flake perimeter.**    
 
@@ -167,7 +167,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Exterior platform curve.    
   - Flake edge.   
 
-**Function**: [flake-perimeter](Repository-Data/r-python functions/flake-perimeter.R)   
+**Function**: [flake-perimeter](../r-python functions/flake-perimeter.R)   
 
 ### **Long-axis length.**    
 
@@ -181,7 +181,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)     
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)     
 
 ### **Axial length.**   
 
@@ -195,7 +195,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Box length.**     
 **Description.**  Defined by extending the axial‑length vector (perpendicular to the platform width vector) until it reaches a point that forms a 90º angle with the distal long‑axis point. The resulting measurement corresponds to the linear distance between the point of percussion and this extended intersection point.   
@@ -208,7 +208,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Long-axis width**.   
 **Description.** A perpendicular line is defined at the midpoint of the long-axis vector, and the two edge landmarks it intersects (taken from the previously resampled 600‑point edge curve) are identified. Long‑axis width is the linear distance between these two intersection points.    
@@ -221,7 +221,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
   
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
   
 ### **Axial width.**    
 
@@ -235,7 +235,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Box width.**    
 **Description.** Uses the same procedure than the long-axis width, but taking as a reference the box length to generate the midpoint and corresponding perpendicular line.   
@@ -248,7 +248,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Right platform side.  
   - Flake edge.   
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Mean thickness.**    
 **Description.** Derived from the landmarks, it is calculated by pairing each dorsal‑surface landmark with its closest ventral‑surface counterpart, and the linear distance between the two is computed. This procedure yields 150 thickness values, and mean thickness corresponds to the average of these paired distances.   
@@ -259,7 +259,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Ventral surface.    
   - Dorsal surface.     
 
-**Function**: [mean_and_max_thickness](Repository-Data/r-python functions/mean_and_max_thickness.R)  
+**Function**: [mean_and_max_thickness](../r-python functions/mean_and_max_thickness.R)  
 
 ###	**Maximum thickness.** 
 **Description.** Among the previously calculated 150 paired distances, maximum thickness corresponds to the largest value, representing the point of greatest dorsal–ventral separation across the flake.    
@@ -270,7 +270,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Ventral surface.    
   - Dorsal surface.    
 
-**Function**: [mean_and_max_thickness](Repository-Data/r-python functions/mean_and_max_thickness.R)  
+**Function**: [mean_and_max_thickness](../r-python functions/mean_and_max_thickness.R)  
 
 ### **Long-axis thickness.**   
 **Description.** Selects the closest dorsal ventral landmarks at the midpoint of the long-axis length, and calculates the distance between both of them.     
@@ -285,7 +285,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Ventral surface.    
   - Dorsal surface.    
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ###	**Axial thickness**. 
 **Description.** Selects the closest dorsal ventral landmarks at the midpoint of the axial length, and calculates the distance between both of them.   
@@ -300,7 +300,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Ventral surface.    
   - Dorsal surface.    
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Box thickness.**    
 **Description.** Selects the closest dorsal ventral landmarks at the midpoint of the box length, and calculates the distance between both of them.
@@ -315,7 +315,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Ventral surface.    
   - Dorsal surface.    
 
-**Function**: [flake_measurements](Repository-Data/r-python functions/flake_measurements.R)    
+**Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Platform surface area.** 
 
@@ -329,7 +329,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Exterior platform curve.   
   - Platform surface.    
 
-**Function**: [surface area platform dorsal ventral](Repository-Data/r-python functions/surface area platform dorsal ventral.py)    
+**Function**: [surface area platform dorsal ventral](../r-python functions/surface area platform dorsal ventral.py)    
 
 ###	**Surface area of the dorsal side**. 
 **Description.** Uses the same procedure as for platform surface area, but using the landmarks corresponding to the dorsal surface and flake edge.   
@@ -341,7 +341,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Flake edge.    
   - Dorsal surface.    
 
-**Function**: [surface area platform dorsal ventral](Repository-Data/r-python functions/surface area platform dorsal ventral.py)      
+**Function**: [surface area platform dorsal ventral](../r-python functions/surface area platform dorsal ventral.py)      
 
 ### **Surface area of the ventral side.**    
 
@@ -354,4 +354,4 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Flake edge.    
   - Ventral surface.    
 
-**Function**: [surface area platform dorsal ventral](Repository-Data/r-python functions/surface area platform dorsal ventral.py)    
+**Function**: [surface area platform dorsal ventral](../r-python functions/surface area platform dorsal ventral.py)    

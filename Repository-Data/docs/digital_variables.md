@@ -53,8 +53,7 @@ been resampled to 300 equidistant landmarks.
 - Right platform side.  
 - Exterior platform curve.
 
-**Function**:
-[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+**Function**: [pd-digital](../r-python%20functions/pd-digital.R)
 
 ### **Maximum platform depth.**
 
@@ -72,8 +71,7 @@ resampled to 300 equidistant points.
 - Right platform side.  
 - Exterior platform curve.
 
-**Function**:
-[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+**Function**: [pd-digital](../r-python%20functions/pd-digital.R)
 
 ### **Box platform depth.**
 
@@ -93,8 +91,7 @@ percussion to the extended point is calculated.
 - Right platform side.  
 - Exterior platform curve.
 
-**Function**:
-[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+**Function**: [pd-digital](../r-python%20functions/pd-digital.R)
 
 ### **Platform Surface Interior Angle (PSIA)(McPherron et al. 2020)**.
 
@@ -108,7 +105,7 @@ percussion (landmark 1) and the two platform lateral landmarks
 - Left platform side.  
 - Right platform side.
 
-**Function**: [psia](Repository-Data/r-python%20functions/psia.R)
+**Function**: [psia](../r-python%20functions/psia.R)
 
 ### **Platform perimeter.**
 
@@ -128,7 +125,7 @@ and captures the overall extent of the platform surface.
 - Right interior platform curve.
 
 **Function**:
-[platform-perimeter](Repository-Data/r-python%20functions/platform-perimeter.R)
+[platform-perimeter](../r-python%20functions/platform-perimeter.R)
 
 ### **Fracture angle.**
 
@@ -147,8 +144,7 @@ angle.
 - Right interior platform curve.  
 - Flake edge.
 
-**Function**:
-[fracture-angle](Repository-Data/r-python%20functions/fracture-angle.R)
+**Function**: [fracture-angle](../r-python%20functions/fracture-angle.R)
 
 ### **Bilateral Platform Angle (BPA).**
 
@@ -171,7 +167,7 @@ of the two edge vectors.
 - Right platform side.  
 - Flake edge.
 
-**Function**: [bpa](Repository-Data/r-python%20functions/bpa.R)
+**Function**: [bpa](../r-python%20functions/bpa.R)
 
 ### **Edge length.**
 
@@ -186,8 +182,7 @@ ordered 3D landmark sequence.
 - Exterior platform curve.
 - Flake edge.
 
-**Function**:
-[edge_length](Repository-Data/r-python%20functions/edge_length.R)
+**Function**: [edge_length](../r-python%20functions/edge_length.R)
 
 ### **Mean absolute curvature (MAC) of the edge.**
 
@@ -207,7 +202,7 @@ descriptor of overall edge curvature.
 - Flake edge.
 
 **Function**:
-[edge-mean-absolute-curvature](Repository-Data/r-python%20functions/edge-mean-absolute-curvature.R)
+[edge-mean-absolute-curvature](../r-python%20functions/edge-mean-absolute-curvature.R)
 
 ### **Flake perimeter.**
 
@@ -223,7 +218,7 @@ closed polygon whose area is calculated using the shoelace algorithm.
 - Flake edge.
 
 **Function**:
-[flake-perimeter](Repository-Data/r-python%20functions/flake-perimeter.R)
+[flake-perimeter](../r-python%20functions/flake-perimeter.R)
 
 ### **Long-axis length.**
 
@@ -242,7 +237,7 @@ length.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Axial length.**
 
@@ -262,7 +257,7 @@ closest point on the resampled edge curve.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Box length.**
 
@@ -281,7 +276,7 @@ percussion and this extended intersection point.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Long-axis width**.
 
@@ -299,7 +294,7 @@ width is the linear distance between these two intersection points.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Axial width.**
 
@@ -316,7 +311,7 @@ corresponding perpendicular line.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Box width.**
 
@@ -333,7 +328,7 @@ corresponding perpendicular line.
 - Flake edge.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Mean thickness.**
 
@@ -350,7 +345,7 @@ landmarks used**:
 - Dorsal surface.
 
 **Function**:
-[mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+[mean_and_max_thickness](../r-python%20functions/mean_and_max_thickness.R)
 
 ### **Maximum thickness.**
 
@@ -365,7 +360,7 @@ landmarks used**:
 - Dorsal surface.
 
 **Function**:
-[mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+[mean_and_max_thickness](../r-python%20functions/mean_and_max_thickness.R)
 
 ### **Long-axis thickness.**
 
@@ -385,7 +380,7 @@ both of them.
 - Dorsal surface.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Axial thickness**.
 
@@ -405,7 +400,7 @@ of them.
 - Dorsal surface.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Box thickness.**
 
@@ -424,7 +419,7 @@ them. **Units**: mm.
 - Dorsal surface.
 
 **Function**:
-[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+[flake_measurements](../r-python%20functions/flake_measurements.R)
 
 ### **Platform surface area.**
 
@@ -447,7 +442,7 @@ captured by the platform surface landmarks.
 - Platform surface.
 
 **Function**: [surface area platform dorsal
-ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+ventral](../r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
 
 ### **Surface area of the dorsal side**.
 
@@ -463,7 +458,7 @@ edge.
 - Dorsal surface.
 
 **Function**: [surface area platform dorsal
-ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+ventral](../r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
 
 ### **Surface area of the ventral side.**
 
@@ -479,4 +474,4 @@ of landmarks used**:
 - Ventral surface.
 
 **Function**: [surface area platform dorsal
-ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+ventral](../r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
