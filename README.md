@@ -56,6 +56,10 @@ International (CC BY-NC 4.0) license. For more details, see the
 
  
 
+## **Overview of the experiments.**
+
+ 
+
 ## **Structure of the repository**
 
 The repository is organized into [six main folders](Repository-Data),
@@ -69,7 +73,13 @@ repository contents and supporting reproducible analysis.
     documentation on the landmarking protocol (including the View Box
     template for landmarking named Glass-flakes-surfaces.vbrx) and
     variables conforming the tables. The file
-    [digital_variables](Repository-Data/docs/digital_variables.md)
+    [naming_and_common_variables](Repository-Data/docs/naming_and_common_variables.md)
+    provides information on flake and core identifiers, detachment
+    number, flake type classification, and common variables to both
+    datasets. The file
+    [manual_variables](Repository-Data/docs/manual_variables.md)
+    provides information on how each manual variable was recorded. The
+    file [digital_variables](Repository-Data/docs/digital_variables.md)
     provides an extensive description of each of the digital variables
     calculated, including units of measurement, landmarks names and
     indexing, and links to the function where the calculation takes
