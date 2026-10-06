@@ -32,7 +32,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Left platform side.   
   - Right platform side.   
   
-**Function:** [pw_digital](../Repository-Data/r-python functions/pw_digital.R)   
+**Function:** [pw_digital](../r-python functions/pw_digital.R)   
 
 ### **Platform depth.**     
 
