@@ -28,20 +28,33 @@ l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
 
 **Description.** Linear distance in mm from landmark 2 (left lateral of
 the platform) to landmark 3 (right lateral of the platform).  
-**Units:** mm. **Name of landmarks used.** Left platform side and right
-platform side **Index of landmarks used:** 2 and 3.  
+**Units:** mm.  
+**Index of landmarks used:** 2 and 3.  
+**Name of landmarks used:**
+
+- Left platform side.
+- Right platform side.
+
 **Function:**
 [pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
 
-- **Platform depth.** Linear distance originating at the point of
-  percussion (landmark 1) and extending perpendicular to the vector
-  formed by platform width (from landmark 2 to landmark 3). This
-  perpendicular line intersects the closest point on the exterior
-  platform curve, which has been resampled to 300 equidistant landmarks.
+## **Platform depth.**
 
-  - Index of landmarks used: 1, 2, 3 and 14 to 33.  
-  - Function:
-    [pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
+**Description.** Linear distance originating at the point of percussion
+(landmark 1) and extending perpendicular to the vector formed by
+platform width (from landmark 2 to landmark 3). This perpendicular line
+intersects the closest point on the exterior platform curve, which has
+been resampled to 300 equidistant landmarks. **Units**: mm. **Index of
+landmarks used**: 1, 2, 3 and 14 to 33.  
+**Names of landmarks used**:
+
+- Point of percussion.  
+- Left platform side.
+- Right platform side.  
+- Exterior platform curve.
+
+**Function**:
+[pd-digital](Repository-Data/r-python%20functions/pd-digital.R)
 
 - **Maximum platform depth.** Greatest perpendicular distance (relative
   to platform width) between the interior platform curves and the
