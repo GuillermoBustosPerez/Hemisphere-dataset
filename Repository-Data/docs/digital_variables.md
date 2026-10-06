@@ -36,7 +36,7 @@ platform) to landmark 3 (right lateral of the platform).
 - Right platform side.
 
 **Function:**
-[pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
+[pw_digital](../Repository-Data/r-python%20functions/pw_digital.R)
 
 ### **Platform depth.**
 

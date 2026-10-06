@@ -2,10 +2,6 @@
 title: "Digital variables"
 format: gfm
 ---
-```{r}
-#| include: false
-setwd("E:/02 CAMPOS PROPIOS ARQUEO/12 Repositories/Hemisphere-dataset/Hemisphere-dataset")
-```
 
 ## **General Information**    
 
@@ -36,7 +32,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Left platform side.   
   - Right platform side.   
   
-**Function:** [pw_digital](Repository-Data/r-python functions/pw_digital.R)   
+**Function:** [pw_digital](../Repository-Data/r-python functions/pw_digital.R)   
 
 ### **Platform depth.**     
 
