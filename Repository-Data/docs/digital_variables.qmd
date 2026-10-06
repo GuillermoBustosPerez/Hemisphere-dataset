@@ -22,10 +22,13 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ## **Extended description of the extracted digital variables**   
 
-* **Platform width.** Linear distance in mm from landmark 2 (left lateral of the platform) to landmark 3 (right lateral of the platform).      
+### **Platform width.**
 
-  * Index of landmarks used: 2 and 3.   
-  * Function: [pw_digital](Repository-Data/r-python functions/pw_digital.R)   
+**Description.** Linear distance in mm from landmark 2 (left lateral of the platform) to landmark 3 (right lateral of the platform).      
+**Units:** mm.
+**Name of landmarks used.** Left platform side and right platform side
+**Index of landmarks used:** 2 and 3.   
+**Function:** [pw_digital](Repository-Data/r-python functions/pw_digital.R)   
 
 * **Platform depth.** Linear distance originating at the point of percussion (landmark 1) and extending perpendicular to the vector formed by platform width (from landmark 2 to landmark 3). This perpendicular line intersects the closest point on the exterior platform curve, which has been resampled to 300 equidistant landmarks. 
 

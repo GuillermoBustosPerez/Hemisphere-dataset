@@ -24,13 +24,14 @@ l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
 
 ## **Extended description of the extracted digital variables**
 
-- **Platform width.** Linear distance in mm from landmark 2 (left
-  lateral of the platform) to landmark 3 (right lateral of the
-  platform).
+### **Platform width.**
 
-  - Index of landmarks used: 2 and 3.  
-  - Function:
-    [pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
+**Description.** Linear distance in mm from landmark 2 (left lateral of
+the platform) to landmark 3 (right lateral of the platform).  
+**Units:** mm. **Name of landmarks used.** Left platform side and right
+platform side **Index of landmarks used:** 2 and 3.  
+**Function:**
+[pw_digital](Repository-Data/r-python%20functions/pw_digital.R)
 
 - **Platform depth.** Linear distance originating at the point of
   percussion (landmark 1) and extending perpendicular to the vector
