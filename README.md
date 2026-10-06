@@ -71,8 +71,9 @@ repository contents and supporting reproducible analysis.
     variables conforming the tables. The file
     [digital_variables](Repository-Data/docs/digital_variables.md)
     provides an extensive description of each of the digital variables
-    calculated, including units of measurement, and landmarks names and
-    indexing.
+    calculated, including units of measurement, landmarks names and
+    indexing, and links to the function where the calculation takes
+    place.
 
 2)  The [Tables](Repository-Data/Tables) folder contains three tabular
     datasets. “Hemi_manual_data.csv” stores only manually recorded
@@ -114,31 +115,36 @@ repository contents and supporting reproducible analysis.
 
  
 
-## **Manually recorded data variables.**
+## **Versioning.**
 
-- **Platform depth (PD).** Measured with a digital caliper (precision of
-  0.01 mm) from the point of percussion to the exterior surface of the
-  platform immediate opposite.
+The use of 3D meshes and landmark data creates opportunities to
+continuously develop, test, and refine new variables and analytical
+routines for lithic studies, while also facilitating the incorporation
+of additional mechanically produced flakes as they become available. For
+this reason, the repository has been designed as a dynamic resource that
+follows the FAIR principles and employs a three‑level versioning system.
 
-- **Platform width (PW).** Measured with a digital caliper (precision of
-  0.01 mm) from one lateral extremity of the platform edge to the other.
+**Minor updates** correspond to small modifications that do not affect
+the structure of the dataset, such as correcting typographical errors,
+reorganizing tables, or optimizing scripts and functions.
 
-- **Flake length.** Measured with a digital caliper (precision of
-  0.01 mm) from the point of percussion to the most distal point on the
-  flake edge.
+**Intermediate updates** involve the expansion or reorganization of
+existing experimental collections and may include the addition of new
+variables derived from landmarks or 3D meshes.
 
-- **Flake width.** Measured with a digital caliper (precision of
-  0.01 mm) at the midpoint of the length axis of the flake and
-  perpendicular to it.
-
-- **Flake thickness.** Measured with a digital caliper (precision of
-  0.01 mm) at the midpoint of the length axis of the flake.
-
-- **Maximum flake thickness.** Measured with a digital caliper
-  (precision of 0.01 mm) at any point of the flake.
-
-- **Flake mass.** Measured with a digital scale (precision of 0.01 g).
+**Major updates** correspond to substantial changes in repository
+structure and the integration of datasets generated through new
+experimental programs. This versioning strategy ensures both long‑term
+stability and the continued growth of the repository as new data and
+analytical tools become available.
 
  
+
+## **Citation.**
+
+The repository is currently maintained as a private GitHub repository.
+Upon acceptance of the manuscript, it will be deposited in Zenodo and
+assigned a persistent DOI, ensuring long‑term accessibility and citation
+of the dataset.
 
 </div>
