@@ -28,7 +28,9 @@ l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
 from the point of percussion to the exterior surface of the platform
 immediate opposite.  
 **Units:** mm.  
-**References**:
+**References**: Dibble and Lenoir ([1995](#ref-dibble1995e)); Dibble and
+Rezek ([2009](#ref-dibbleIntroducingNewExperimental2009)); Dibble and
+Pelcin ([1995](#ref-dibbleEffectHammerMass1995))
 
 ### **Platform width (PW).**
 
@@ -120,7 +122,8 @@ of the hammer.
 **Description.** Approximate geometric form of the platform.  
 **Units:** character  
 **Column name:** platform_morph  
-**References**:
+**References**: Muller and Clarkson
+([2016](#ref-mullerNewMethodAccurately2016))
 
 ### **Platform surface**
 
@@ -162,6 +165,32 @@ Yes/No
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 entry-spacing="0" line-spacing="2">
+
+<div id="ref-dibble1995e" class="csl-entry">
+
+Dibble, H. L., & Lenoir, M. (1995). *The Middle Paleolithic site of
+Combe-Capelle Bas (France)*. Pennsylvania: The University Museum
+University of Pennsylvania.
+
+</div>
+
+<div id="ref-dibbleEffectHammerMass1995" class="csl-entry">
+
+Dibble, H. L., & Pelcin, A. (1995). The Effect of Hammer Mass and
+Velocity on Flake Mass. *Journal of Archaeological Science*, *22*(3),
+429–439. <https://doi.org/10.1006/jasc.1995.0042>
+
+</div>
+
+<div id="ref-dibbleIntroducingNewExperimental2009" class="csl-entry">
+
+Dibble, H. L., & Rezek, Z. (2009). Introducing a new experimental design
+for controlled studies of flake formation: Results for exterior platform
+angle, platform depth, angle of blow, velocity, and force. *Journal of
+Archaeological Science*, *36*(9), 1945–1954.
+<https://doi.org/10.1016/j.jas.2009.05.004>
+
+</div>
 
 <div id="ref-mullerNewMethodAccurately2016" class="csl-entry">
 

@@ -28,7 +28,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 **Description.** Measured with a digital caliper (precision of 0.01 mm) from the point of percussion to the exterior surface of the platform immediate opposite.   
 **Units:** mm.  
-**References**: 
+**References**: @dibble1995e; @dibbleIntroducingNewExperimental2009; @dibbleEffectHammerMass1995    
 
 ### **Platform width (PW).**    
 **Description.** Measured with a digital caliper (precision of 0.01 mm) from one lateral extremity of the platform edge to the other.   
@@ -98,13 +98,13 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Description.** Approximate geometric form of the platform.   
 **Units:** character    
 **Column name:**	platform_morph	
-**References**:  
+**References**: @mullerNewMethodAccurately2016    
 
 ### **Platform surface**   
 **Description.** 
 **Units:** $mm^2$    
 **Column name:** Plat_surf_manual	
-**References**: @mullerNewMethodAccurately2016   
+**References**: @mullerNewMethodAccurately2016    
 
 ### **Time difference**   
 **Description.** Time between the impact of the hammer on the core and flake detachment.  
