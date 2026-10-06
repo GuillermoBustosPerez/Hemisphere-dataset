@@ -126,7 +126,8 @@ of the hammer.
 
 **Description.** **Units:** $mm^2$  
 **Column name:** Plat_surf_manual  
-**References**:
+**References**: Muller and Clarkson
+([2016](#ref-mullerNewMethodAccurately2016))
 
 ### **Time difference**
 
@@ -158,3 +159,17 @@ Yes/No
  
 
 ### **References**
+
+<div id="refs" class="references csl-bib-body hanging-indent"
+entry-spacing="0" line-spacing="2">
+
+<div id="ref-mullerNewMethodAccurately2016" class="csl-entry">
+
+Muller, A., & Clarkson, C. (2016). A new method for accurately and
+precisely measuring flake platform area. *Journal of Archaeological
+Science: Reports*, *8*, 178–186.
+<https://doi.org/10.1016/j.jasrep.2016.06.015>
+
+</div>
+
+</div>

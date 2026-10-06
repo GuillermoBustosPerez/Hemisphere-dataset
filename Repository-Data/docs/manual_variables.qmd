@@ -1,6 +1,10 @@
 ---
 title: "Manual variables"
 format: gfm
+bibliography: ../../references.bib
+csl: "../../journal_paleolithic_archaeology.csl"
+link-citations: true
+linkcolor: blue
 ---
 
 **Authors:**    
@@ -100,7 +104,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Description.** 
 **Units:** $mm^2$    
 **Column name:** Plat_surf_manual	
-**References**:   
+**References**: @mullerNewMethodAccurately2016   
 
 ### **Time difference**   
 **Description.** Time between the impact of the hammer on the core and flake detachment.  
