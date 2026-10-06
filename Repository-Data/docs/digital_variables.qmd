@@ -2,6 +2,10 @@
 title: "Digital variables"
 format: gfm
 ---
+```{r}
+#| include: false
+setwd("E:/02 CAMPOS PROPIOS ARQUEO/12 Repositories/Hemisphere-dataset/Hemisphere-dataset")
+```
 
 ## **General Information**    
 
@@ -24,7 +28,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ### **Platform width.**
 
-**Description.** Linear distance in mm from landmark 2 (left lateral of the platform) to landmark 3 (right lateral of the platform).      
+**Description.** Linear distance from landmark 2 (left lateral of the platform) to landmark 3 (right lateral of the platform).      
 **Units:** mm.   
 **Index of landmarks used:** 2 and 3.   
 **Name of landmarks used:** 

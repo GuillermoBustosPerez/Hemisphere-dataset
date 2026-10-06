@@ -26,8 +26,8 @@ l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
 
 ### **Platform width.**
 
-**Description.** Linear distance in mm from landmark 2 (left lateral of
-the platform) to landmark 3 (right lateral of the platform).  
+**Description.** Linear distance from landmark 2 (left lateral of the
+platform) to landmark 3 (right lateral of the platform).  
 **Units:** mm.  
 **Index of landmarks used:** 2 and 3.  
 **Name of landmarks used:**
