@@ -20,34 +20,34 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   
 <div align="justify">  
 
-### **Flake identifiers**    
+### **Flake and core identifiers**    
 
-The following column names are shared along both types of data sets.
+The following variables are shared across all tables in the repository and provide information on flake identity, core provenance, and reduction sequence.   
 
-**squid:** Corresponds to the flake ID. Naming convention establishes the initial use of an *E* (for experiment), the name of the core, and the number of the detachment separated by a *-*. That way E3065-3 corresponds to core E3065 and it was the third flake detached.   
+**squid:** Unique identifier assigned to each flake. The naming convention consists of the prefix *E* (for experiment), followed by the core identifier and the detachment number separated by a hyphen. For example, *E3065-3* refers to the third flake detached from core E3065.      
 
-**core.** Core ID which specifies the hemisphere core from which the flake was detached. All cores have a 0 index.	
+**core.** Identifier of the hemisphere from which the flake was detached. Each core has a unique identifier independent of the flake numbering system.   
 
 **coretype.** Diameter of the knapped hemisphere with possible values being 6, 8 or 10 cm.    
 
 **counter.** Number of detachment of the flake.  
 
-**Flake_type.** Classification of the flake according to the presence of scars. Values are:   
+**Flake_type.** Classification of the flake according to the presence of scars:   
 
-  * Primary flakes: no scars present.   
+  * Primary flakes: no scars from previous removals are present on the dorsal surface.   
   
-  * Secondary flakes: detachment captures one or two scars from previous removals.   
+  * Secondary flakes: the detached flake captures one or two scars resulting from previous removals.      
   
-  * Tertiary flakes: dorsal surface captured scars resulting from multiple preceding removals.    
+  * Tertiary flakes: the dorsal surface records scars originating from multiple preceding removals.    
 
 ### **Common variables to digital and manually recorded data**   
 
-Although manually recorded, for practical reasons of analysis, both groups of data share a common set of variables that describe the experimental conditions under which each flake was produced. These are:
+Although the repository distinguishes between manually recorded and digitally derived measurements, both datasets include a common set of variables describing the experimental conditions under which each flake was produced.    
 
-**Force of detachment.** Force required for the detachment of the flake. Measured in lbf by a load cell during percussion. Measured in lbf by a load cell during percussion.       
+**Force of detachment.** . Force required to detach the flake during percussion. This variable was recorded in pounds-force (lbf) using a load cell integrated into the mechanical flaking apparatus.           
 
-**Angle of blow (AOB).** Parameter fixed by the 3D‑printed core holder and takes one of two values, 0º or 20º, reflecting the controlled variation in striking angle implemented during the experiments.   
+**Angle of blow (AOB).** Angle at which the blow was delivered to the core. This parameter was controlled by the 3D‑printed core holders and takes one of two values, 0º or 20º.      
 
-**Flake termination.** Distal termination of the flake.     
+**Flake termination.** Distal termination type of the flake, describing the manner in which the fracture propagated and ended during detachment.    
 
 </div>    
