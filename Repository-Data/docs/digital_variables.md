@@ -282,118 +282,202 @@ percussion and this extended intersection point.
 - Flake edge.
 
 **Function**:
-[flake_measurements](r-python%20functions/flake_measurements.R)
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
 ### **Long-axis width**.
 
-- A perpendicular line is defined at the midpoint of the long-axis
-  vector, and the two edge landmarks it intersects (taken from the
-  previously resampled 600‑point edge curve) are identified. Long‑axis
-  width is the linear distance between these two intersection points.
+**Description.** A perpendicular line is defined at the midpoint of the
+long-axis vector, and the two edge landmarks it intersects (taken from
+the previously resampled 600‑point edge curve) are identified. Long‑axis
+width is the linear distance between these two intersection points.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134.  
+**Names of landmarks used**:
 
-- Index of landmarks used: 1, 2, 3; and 53 and 134.  
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.
 
-- Function:
-  [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
-
-**Description.** **Units**: **Index of landmarks used**: **Names of
-landmarks used**:  
 **Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
-- **Axial width.** Uses the same procedure than the long-axis width, but
-  taking as a reference the axial length to generate the midpoint and
-  corresponding perpendicular line.
+### **Axial width.**
 
-- Index of landmarks used: 1, 2, 3; and 53 and 134.  
+**Description.** Uses the same procedure than the long-axis width, but
+taking as a reference the axial length to generate the midpoint and
+corresponding perpendicular line.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134.  
+**Names of landmarks used**:
 
-- Function:
-  [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.
 
-**Description.** **Units**: **Index of landmarks used**: **Names of
-landmarks used**:  
 **Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
-- **Box width.** Uses the same procedure than the long-axis width, but
-  taking as a reference the box length to generate the midpoint and
-  corresponding perpendicular line.
+### **Box width.**
 
-  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
-  - Function:
-    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+**Description.** Uses the same procedure than the long-axis width, but
+taking as a reference the box length to generate the midpoint and
+corresponding perpendicular line.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134.  
+**Names of landmarks used**:
 
-- **Mean thickness.** Derived from the landmarks, it is calculated by
-  pairing each dorsal‑surface landmark with its closest ventral‑surface
-  counterpart, and the linear distance between the two is computed. This
-  procedure yields 150 thickness values, and mean thickness corresponds
-  to the average of these paired distances.
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.
 
-  - Index of landmarks used: 244 to 393; and 394 and 543.  
-  - Function:
-    [mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+**Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
-- **Maximum thickness.** Among the previously calculated 150 paired
-  distances, maximum thickness corresponds to the largest value,
-  representing the point of greatest dorsal–ventral separation across
-  the flake.
+### **Mean thickness.**
 
-- Index of landmarks used: 244 to 393; and 394 and 543.  
+**Description.** Derived from the landmarks, it is calculated by pairing
+each dorsal‑surface landmark with its closest ventral‑surface
+counterpart, and the linear distance between the two is computed. This
+procedure yields 150 thickness values, and mean thickness corresponds to
+the average of these paired distances.  
+**Units**: mm.  
+**Index of landmarks used**: 244 to 393; and 394 and 543. **Names of
+landmarks used**:
 
-- Function:
-  [mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
+- Ventral surface.  
+- Dorsal surface.
 
-- **Long-axis thickness.** Selects the closest dorsal ventral landmarks
-  at the midpoint of the long-axis length, and calculates the distance
-  between both of them.
+**Function**:
+[mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
 
-  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
-  - Function:
-    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+### **Maximum thickness.**
 
-- **Axial thickness**. Selects the closest dorsal ventral landmarks at
-  the midpoint of the axial length, and calculates the distance between
-  both of them.
+**Description.** Among the previously calculated 150 paired distances,
+maximum thickness corresponds to the largest value, representing the
+point of greatest dorsal–ventral separation across the flake.  
+**Units**: mm.  
+**Index of landmarks used**: 244 to 393; and 394 and 543. **Names of
+landmarks used**:
 
-- Index of landmarks used: 1, 2, 3; and 53 and 134.  
+- Ventral surface.  
+- Dorsal surface.
 
-- Function:
-  [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+**Function**:
+[mean_and_max_thickness](Repository-Data/r-python%20functions/mean_and_max_thickness.R)
 
-- **Box thickness.** Selects the closest dorsal ventral landmarks at the
-  midpoint of the box length, and calculates the distance between both
-  of them.
+### **Long-axis thickness.**
 
-  - Index of landmarks used: 1, 2, 3; and 53 and 134.  
-  - Function:
-    [flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+**Description.** Selects the closest dorsal ventral landmarks at the
+midpoint of the long-axis length, and calculates the distance between
+both of them.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134, 244 to 393; and
+394 and 543.  
+**Names of landmarks used**:
 
-- **Platform surface area.** Uses the platform‑surface landmarks to
-  reconstruct topography and calculate the surface area enclosed by the
-  platform‑curve landmarks. The landmarks are first aligned using a
-  PCA‑based rotation that centres the configuration and orients its
-  principal axes to the XY plane. A triangulated mesh is then generated
-  from the rotated points, and only triangles whose normals fall within
-  a specified angular threshold toward +Z are retained. The area of this
-  filtered mesh represents the platform surface area, incorporating the
-  local topography captured by the platform surface landmarks.
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.  
+- Ventral surface.  
+- Dorsal surface.
 
-  - Index of landmarks used: 4 to 43; and 144 to 243  
-  - Function: [surface area platform dorsal
-    ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+**Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
-- **Surface area of the dorsal side**. Uses the same procedure as for
-  platform surface area, but using the landmarks corresponding to the
-  dorsal surface and flake edge.
+### **Axial thickness**.
 
-- Index of landmarks used: 14 to 33; and 394 to 543  
+**Description.** Selects the closest dorsal ventral landmarks at the
+midpoint of the axial length, and calculates the distance between both
+of them.  
+**Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134, 244 to 393; and
+394 and 543.  
+**Names of landmarks used**:
 
-- Function: [surface area platform dorsal
-  ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.  
+- Ventral surface.  
+- Dorsal surface.
 
-- **Surface area of the ventral side.** Uses the same procedure as for
-  platform surface area, but using the landmarks corresponding to the
-  ventral surface and flake edge.
+**Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
 
-- Index of landmarks used: 4 to 14, 34 to 43; and 244 to 393.  
+### **Box thickness.**
 
-- Function: [surface area platform dorsal
-  ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+**Description.** Selects the closest dorsal ventral landmarks at the
+midpoint of the box length, and calculates the distance between both of
+them. **Units**: mm.  
+**Index of landmarks used**: 1, 2, 3; and 53 and 134, 244 to 393; and
+394 and 543.  
+**Names of landmarks used**:
+
+- Point of percussion.  
+- Left platform side.  
+- Right platform side.  
+- Flake edge.  
+- Ventral surface.  
+- Dorsal surface.
+
+**Function**:
+[flake_measurements](Repository-Data/r-python%20functions/flake_measurements.R)
+
+### **Platform surface area.**
+
+**Description.** Uses the platform‑surface landmarks to reconstruct
+topography and calculate the surface area enclosed by the platform‑curve
+landmarks. The landmarks are first aligned using a PCA‑based rotation
+that centres the configuration and orients its principal axes to the XY
+plane. A triangulated mesh is then generated from the rotated points,
+and only triangles whose normals fall within a specified angular
+threshold toward +Z are retained. The area of this filtered mesh
+represents the platform surface area, incorporating the local topography
+captured by the platform surface landmarks.  
+**Units**: $$mm^2$$. **Index of landmarks used**: 4 to 43; and 144 to
+243  
+**Names of landmarks used**:
+
+- Left interior platform curve.  
+- Right interior platform curve.  
+- Exterior platform curve.  
+- Platform surface.
+
+**Function**: [surface area platform dorsal
+ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+
+### **Surface area of the dorsal side**.
+
+**Description.** Uses the same procedure as for platform surface area,
+but using the landmarks corresponding to the dorsal surface and flake
+edge.  
+**Units**: $$mm^2$$.  
+**Index of landmarks used**: 14 to 33; and 394 to 543.  
+**Names of landmarks used**:
+
+- Exterior platform curve.  
+- Flake edge.  
+- Dorsal surface.
+
+**Function**: [surface area platform dorsal
+ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
+
+### **Surface area of the ventral side.**
+
+**Description.** Uses the same procedure as for platform surface area,
+but using the landmarks corresponding to the ventral surface and flake
+edge.  
+**Units**: $$mm^2$$.  
+**Index of landmarks used**: 4 to 14, 34 to 43; and 244 to 393. **Names
+of landmarks used**:
+
+- Exterior platform curve.  
+- Flake edge.  
+- Ventral surface.
+
+**Function**: [surface area platform dorsal
+ventral](Repository-Data/r-python%20functions/surface%20area%20platform%20dorsal%20ventral.py)
