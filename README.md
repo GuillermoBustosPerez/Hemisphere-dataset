@@ -59,7 +59,9 @@ International (CC BY-NC 4.0) license. For more details, see the
 ## **Overview of the experiments.**
 
 All flakes were produced using the mechanical flaking machine known
-“Igor” (Dibble and Rezek 2009; Li et al. 2023). This machine is composed
+“Igor” ([Dibble and Rezek
+2009](#ref-dibbleIntroducingNewExperimental2009); [Li et al.
+2023](#ref-liSynthesisDibbleControlled2023)). This machine is composed
 of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
 is attached to a rod assembly with a steel hammer tip. On activation,
 the rod assembly extends downwards, hitting the glass core located below
@@ -86,6 +88,39 @@ AOB of 0°, whereas a second holder was designed to provide an AOB of
 press and immobilize the core, with a piece of leather placed between
 the metal spacer and the glass to cushion and improve pressure
 distribution.
+
+ 
+
+## **3D scanning**
+
+Flakes detached from glass cores are transparent, resulting in a surface
+not suited for structured light scanners. Because of this, prior to
+scanning, each flake was coated with a thin layer of acrylic paint to
+create an opaque and stable surface suitable for structured‑light
+acquisition. This coating is of long‑term durability and preserves the
+diagnostic features of the conchoidal fracture, including the point of
+percussion, bulb, ripples, and erailleur scars. The resulting matte
+finish allowed the scanner to capture fine‑scale surface morphology
+without interference from transparency or reflectivity.
+
+All flakes were scanned using an Artec Micro II structured‑light
+scanner. This workflow produced high‑density 3D meshes that capture
+fine‑scale surface morphology, including platform features, edge
+irregularities, and dorsal scar patterns. The Artec Micro II provides
+automated turntable rotation and fixed optical geometry, which ensured
+consistent acquisition conditions across specimens and minimized
+operator‑driven variability. Each scan was processed using the
+manufacturer’s software to align frames, remove noise, and generate
+watertight meshes suitable for geometric morphometric analysis. The
+resulting models form the core digital record of the experimental
+collection and serve as the basis for subsequent landmarking,
+measurement extraction, and reproducible analytic workflows. The meshes
+were subsequently decimated to 200,000 faces using the Rvcg ([Schlager
+2017](#ref-schlagerMorphoRvcgShape2017)) package v.0.25. A small number
+of meshes required Poisson surface reconstruction in CloudCompare due to
+problems in normal estimation during scanning. These meshes were
+subsequently decimated and subjected to the same quality-control
+procedures as the remainder of the collection.
 
  
 
@@ -198,5 +233,41 @@ The repository is currently maintained as a private GitHub repository.
 Upon acceptance of the manuscript, it will be deposited in Zenodo and
 assigned a persistent DOI, ensuring long‑term accessibility and citation
 of the dataset.
+
+## **References**
+
+</div>
+
+<div id="refs" class="references csl-bib-body hanging-indent"
+entry-spacing="0" line-spacing="2">
+
+<div id="ref-dibbleIntroducingNewExperimental2009" class="csl-entry">
+
+Dibble, H. L., & Rezek, Z. (2009). Introducing a new experimental design
+for controlled studies of flake formation: Results for exterior platform
+angle, platform depth, angle of blow, velocity, and force. *Journal of
+Archaeological Science*, *36*(9), 1945–1954.
+<https://doi.org/10.1016/j.jas.2009.05.004>
+
+</div>
+
+<div id="ref-liSynthesisDibbleControlled2023" class="csl-entry">
+
+Li, L., Lin, S., McPherron, S. P., Abdolahzadeh, A., Chan, A.,
+Dogandžić, T., et al. (2023). A Synthesis of the Dibble et al.
+Controlled Experiments into the Mechanics of Lithic Production. *Journal
+of Archaeological Method and Theory*, *30*(4), 1284–1325.
+<https://doi.org/10.1007/s10816-022-09586-2>
+
+</div>
+
+<div id="ref-schlagerMorphoRvcgShape2017" class="csl-entry">
+
+Schlager, S. (2017). Morpho and Rvcg – Shape Analysis in R. In G. Zheng,
+S. Li, & G. Székely (Eds.), *Statistical Shape and Deformation Analysis*
+(pp. 217–256). Elsevier.
+<https://doi.org/10.1016/B978-0-12-810493-4.00011-0>
+
+</div>
 
 </div>

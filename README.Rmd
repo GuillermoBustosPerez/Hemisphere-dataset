@@ -4,6 +4,10 @@ author: "Guillermo Bustos-Pérez"
 output: 
     md_document:
       variant: gfm
+bibliography: references.bib
+csl: "journal_paleolithic_archaeology.csl"
+link-citations: true
+linkcolor: blue
 ---
 
 ```{r setup, include=FALSE}
@@ -49,9 +53,17 @@ The following data and code is publish under a Non Commercial 4.0 International 
 
 ## **Overview of the experiments.**   
 
-All flakes were produced using the mechanical flaking machine known “Igor” (Dibble and Rezek 2009; Li et al. 2023). This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder is attached to a rod assembly with a steel hammer tip. On activation, the rod assembly extends downwards, hitting the glass core located below and mimicking the “follow through” action of a flint knapper. The hammer is beveled to a flat tip as described in previous experimental set ups. We used hemisphere, optically clear K9 glass cores commercially available from Schreiber glass. These half hemisphere cores have two surfaces: a flat surface roughly corresponding to the equator of the sphere with a diameter of 6, 8 or 10 cm (this surface serves as the percussion surface); and the curved exterior surface of the sphere, from which the flakes were detached. Despite being industrially manufactured, there is some variability in the initial size and weight of both types of cores. On average, the 6 cm diameter cores weighted 125.18 ± 7.68 g and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had an average height of 4.65 ± 0.2 cm.   
+All flakes were produced using the mechanical flaking machine known “Igor” [@dibbleIntroducingNewExperimental2009; @liSynthesisDibbleControlled2023]. This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder is attached to a rod assembly with a steel hammer tip. On activation, the rod assembly extends downwards, hitting the glass core located below and mimicking the “follow through” action of a flint knapper. The hammer is beveled to a flat tip as described in previous experimental set ups. We used hemisphere, optically clear K9 glass cores commercially available from Schreiber glass. These half hemisphere cores have two surfaces: a flat surface roughly corresponding to the equator of the sphere with a diameter of 6, 8 or 10 cm (this surface serves as the percussion surface); and the curved exterior surface of the sphere, from which the flakes were detached. Despite being industrially manufactured, there is some variability in the initial size and weight of both types of cores. On average, the 6 cm diameter cores weighted 125.18 ± 7.68 g and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had an average height of 4.65 ± 0.2 cm.   
 
 To standardize flake production, core holders were designed in FreeCAD 1.0 (https://www.freecad.org/) and 3D‑printed. For each core size, one holder was designed to maintain a horizontal orientation, providing an AOB of 0°, whereas a second holder was designed to provide an AOB of 20°. Three C‑clamps and a rectangular metal spacer were used to evenly press and immobilize the core, with a piece of leather placed between the metal spacer and the glass to cushion and improve pressure distribution.
+
+\ 
+
+## **3D scanning**   
+
+Flakes detached from glass cores are transparent, resulting in a surface not suited for structured light scanners. Because of this, prior to scanning, each flake was coated with a thin layer of acrylic paint to create an opaque and stable surface suitable for structured‑light acquisition. This coating is of long‑term durability and preserves the diagnostic features of the conchoidal fracture, including the point of percussion, bulb, ripples, and erailleur scars. The resulting matte finish allowed the scanner to capture fine‑scale surface morphology without interference from transparency or reflectivity.    
+
+All flakes were scanned using an Artec Micro II structured‑light scanner. This workflow produced high‑density 3D meshes that capture fine‑scale surface morphology, including platform features, edge irregularities, and dorsal scar patterns. The Artec Micro II provides automated turntable rotation and fixed optical geometry, which ensured consistent acquisition conditions across specimens and minimized operator‑driven variability. Each scan was processed using the manufacturer’s software to align frames, remove noise, and generate watertight meshes suitable for geometric morphometric analysis. The resulting models form the core digital record of the experimental collection and serve as the basis for subsequent landmarking, measurement extraction, and reproducible analytic workflows. The meshes were subsequently decimated to 200,000 faces using the Rvcg [@schlagerMorphoRvcgShape2017] package v.0.25. A small number of meshes required Poisson surface reconstruction in CloudCompare due to problems in normal estimation during scanning. These meshes were subsequently decimated and subjected to the same quality-control procedures as the remainder of the collection.   
 
 \ 
 
@@ -98,5 +110,7 @@ The use of 3D meshes and landmark data creates opportunities to continuously dev
 ## **Citation.**   
 
 The repository is currently maintained as a private GitHub repository. Upon acceptance of the manuscript, it will be deposited in Zenodo and assigned a persistent DOI, ensuring long‑term accessibility and citation of the dataset.  
+
+## **References**   
 
 </div>    
