@@ -37,7 +37,8 @@ Pelcin ([1995](#ref-dibbleEffectHammerMass1995))
 **Description.** Measured with a digital caliper (precision of 0.01 mm)
 from one lateral extremity of the platform edge to the other.  
 **Units:** mm.  
-**References**:
+**References**: Bordes ([1961](#ref-bordes1961b)); Debénath and Dibble
+([1994](#ref-debenathHandbookPaleolithicTypology1994))
 
 ### **Flake length.**
 
@@ -45,7 +46,10 @@ from one lateral extremity of the platform edge to the other.
 from the point of percussion to the most distal point on the flake
 edge.  
 **Units:** mm.  
-**References**:
+**References**: Debénath and Dibble
+([1994](#ref-debenathHandbookPaleolithicTypology1994)); Dibble and
+Lenoir ([1995](#ref-dibble1995e)); Dogandžić et al.
+([2015](#ref-dogandzicEdgeLengthSurface2015))
 
 ### **Flake width.**
 
@@ -53,34 +57,46 @@ edge.
 at the midpoint of the length axis of the flake and perpendicular to
 it.  
 **Units:** mm.  
-**References**:
+**References**: Debénath and Dibble
+([1994](#ref-debenathHandbookPaleolithicTypology1994)); Dibble and
+Lenoir ([1995](#ref-dibble1995e)); Dogandžić et al.
+([2015](#ref-dogandzicEdgeLengthSurface2015))
 
 ### **Flake thickness.**
 
 **Description.** Measured with a digital caliper (precision of 0.01 mm)
 at the midpoint of the length axis of the flake.  
 **Units:** mm.  
-**References**:
+**References**: Debénath and Dibble
+([1994](#ref-debenathHandbookPaleolithicTypology1994)); Dibble and
+Lenoir ([1995](#ref-dibble1995e)); Dogandžić et al.
+([2015](#ref-dogandzicEdgeLengthSurface2015))
 
 ### **Maximum flake thickness.**
 
 **Description.** Measured with a digital caliper (precision of 0.01 mm)
 at any point of the flake.  
 **Units:** mm.  
-**References**:
+**References**: Bordes ([1961](#ref-bordes1961b)); Bustos-Pérez and
+McPherron ([2026](#ref-bustos-perezRulesAreRules2026)); Debénath and
+Dibble ([1994](#ref-debenathHandbookPaleolithicTypology1994));
+González-Molina et al.
+([2020](#ref-gonzalez-molinaDistinguishingDiscoidCentripetal2020));
+Scerri et al. ([2016](#ref-scerriCanLithicAttribute2016))
 
 ### **Flake mass.**
 
 **Description.** Measured with a digital scale (precision of 0.01 g).  
-**Units:** g.  
-**References**:
+**Units:** g.
 
 ### **Force of detachment**
 
 **Description.** Force required for the detachment of the flake.
 Measured in lbf by a load cell during percussion.  
 **Units:** lbf.  
-**References**:
+**References**: Dibble and Rezek
+([2009](#ref-dibbleIntroducingNewExperimental2009)); Li et al.
+([2023](#ref-liSynthesisDibbleControlled2023))
 
 ### **Angle of blow (AOB).**
 
@@ -88,7 +104,10 @@ Measured in lbf by a load cell during percussion.
 one of two values, 0º or 20º, reflecting the controlled variation in
 striking angle implemented during the experiments.  
 **Units:** degrees.  
-**References**:
+**References**: Dibble and Rezek
+([2009](#ref-dibbleIntroducingNewExperimental2009)); Li et al.
+([2023](#ref-liSynthesisDibbleControlled2023)); Li et al.
+([2022](#ref-liQuantifyingKnappingActions2022))
 
 ### **Bulb length**
 
@@ -103,19 +122,26 @@ the platform to the ventral surface. **Units:** mm.
 of the hammer.  
 **Units:** mm  
 **Column name:** ring_crack_width  
-**References**:
+**References**: Li and McPherron
+([2025](#ref-liReconstructingHammerstoneSize2025))
 
 ### **Plane height**
 
-**Description.** Height in plane manually recorded **Units:** mm  
+**Description.** Perpendicular distance between the plane defined by the
+proximal and distal portion of the flake, and its thickness.  
+**Units:** mm  
 **Column name:** plane_height  
-**References**:
+**References**: Andrefsky
+([2005](#ref-andrefskyLithicsMacroscopicApproaches2005))
 
 ### **Curvature**
 
-**Description.** Curvature of the flake **Units:** degrees.  
+**Description.** Defined as the arc created at the height of an
+isosceles triangle that best fits into the length of a flake.  
+**Units:** degrees.  
 **Column name:** Curvature  
-**References**:
+**References**: Andrefsky
+([2005](#ref-andrefskyLithicsMacroscopicApproaches2005))
 
 ### **Platform morphology**
 
@@ -127,7 +153,9 @@ of the hammer.
 
 ### **Platform surface**
 
-**Description.** **Units:** $mm^2$  
+**Description.** Results from applying the corresponding formula of the
+aproximate geometric figure to flake width and depopth.  
+**Units:** $mm^2$  
 **Column name:** Plat_surf_manual  
 **References**: Muller and Clarkson
 ([2016](#ref-mullerNewMethodAccurately2016))
@@ -137,27 +165,28 @@ of the hammer.
 **Description.** Time between the impact of the hammer on the core and
 flake detachment.  
 **Units:** ms  
-**Column name:** time_diff  
-**References**:
+**Column name:** time_diff
 
 ### **Number of scars**
 
 **Description.** Number of scars.  
 **Units:** integer  
 **Column name:** scars  
-**References**:
+**References**: Bustos-Pérez et al.
+([2023](#ref-bustos-perezWhatLiesLevallois2023)); González-Molina et al.
+([2020](#ref-gonzalez-molinaDistinguishingDiscoidCentripetal2020));
+Scerri et al. ([2016](#ref-scerriCanLithicAttribute2016))
 
 ### **Scars organization**
 
 **Description.** Positions of the flake scars **Units:** character  
-**Column name:** scar_organization **References**:
+**Column name:** scar_organization
 
 ### **Eraillure scar**
 
 **Description.** Presence or absence of an eraillure scar. **Units:**
 Yes/No  
-**Column name:** eraillure  
-**References**:
+**Column name:** eraillure
 
  
 
@@ -165,6 +194,46 @@ Yes/No
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 entry-spacing="0" line-spacing="2">
+
+<div id="ref-andrefskyLithicsMacroscopicApproaches2005"
+class="csl-entry">
+
+Andrefsky, W. (2005). *Lithics: Macroscopic approaches to analysis*
+(Second edition.). Cambridge, UK New York: Cambridge University Press.
+
+</div>
+
+<div id="ref-bordes1961b" class="csl-entry">
+
+Bordes, F. (1961). *Typologie du Paléolithique Ancien et Moyen*.
+Bordeaux: CNRS.
+
+</div>
+
+<div id="ref-bustos-perezWhatLiesLevallois2023" class="csl-entry">
+
+Bustos-Pérez, G., Baena, J., & Vaquero, M. (2023). What lies in between:
+Levallois, discoid and intermediate methods. *Journal of Lithic
+Studies*, *10*(2), 32. <https://doi.org/10.2218/jls.7132>
+
+</div>
+
+<div id="ref-bustos-perezRulesAreRules2026" class="csl-entry">
+
+Bustos-Pérez, G., & McPherron, S. P. (2026). The Rules are the Rules.
+Consistency of Drivers of Flake Size and Shape in Mechanical Flaking
+Experiments. *Lithic Technology*, 1–17.
+<https://doi.org/10.1080/01977261.2026.2732584>
+
+</div>
+
+<div id="ref-debenathHandbookPaleolithicTypology1994" class="csl-entry">
+
+Debénath, A., & Dibble, H. L. (1994). *Handbook of Paleolithic Typology:
+Lower and middle paleolithic of Europe (Vol. 1)* (Vol. 1). University of
+Pennsylvania Press.
+
+</div>
 
 <div id="ref-dibble1995e" class="csl-entry">
 
@@ -192,12 +261,69 @@ Archaeological Science*, *36*(9), 1945–1954.
 
 </div>
 
+<div id="ref-dogandzicEdgeLengthSurface2015" class="csl-entry">
+
+Dogandžić, T., Braun, D. R., & McPherron, S. P. (2015). Edge Length and
+Surface Area of a Blank: Experimental Assessment of Measures, Size
+Predictions and Utility. *PLoS ONE*, *10*(9), e0133984.
+<https://doi.org/10.1371/journal.pone.0133984>
+
+</div>
+
+<div id="ref-gonzalez-molinaDistinguishingDiscoidCentripetal2020"
+class="csl-entry">
+
+González-Molina, I., Jiménez-García, B., Maíllo-Fernández, J.-M.,
+Baquedano, E., & Domínguez-Rodrigo, M. (2020). Distinguishing Discoid
+and Centripetal Levallois methods through machine learning. *PLOS ONE*,
+*15*(12), e0244288. <https://doi.org/10.1371/journal.pone.0244288>
+
+</div>
+
+<div id="ref-liSynthesisDibbleControlled2023" class="csl-entry">
+
+Li, L., Lin, S., McPherron, S. P., Abdolahzadeh, A., Chan, A.,
+Dogandžić, T., et al. (2023). A Synthesis of the Dibble et al.
+Controlled Experiments into the Mechanics of Lithic Production. *Journal
+of Archaeological Method and Theory*, *30*(4), 1284–1325.
+<https://doi.org/10.1007/s10816-022-09586-2>
+
+</div>
+
+<div id="ref-liReconstructingHammerstoneSize2025" class="csl-entry">
+
+Li, L., & McPherron, S. P. (2025). Reconstructing hammerstone size flake
+by flake: An experimental approach. *Journal of The Royal Society
+Interface*, *22*(226), 20240879.
+<https://doi.org/10.1098/rsif.2024.0879>
+
+</div>
+
+<div id="ref-liQuantifyingKnappingActions2022" class="csl-entry">
+
+Li, L., Reeves, J. S., Lin, S. C., Tennie, C., & McPherron, S. P.
+(2022). Quantifying knapping actions: A method for measuring the angle
+of blow on flakes. *Archaeological and Anthropological Sciences*,
+*14*(8), 156. <https://doi.org/10.1007/s12520-022-01626-y>
+
+</div>
+
 <div id="ref-mullerNewMethodAccurately2016" class="csl-entry">
 
 Muller, A., & Clarkson, C. (2016). A new method for accurately and
 precisely measuring flake platform area. *Journal of Archaeological
 Science: Reports*, *8*, 178–186.
 <https://doi.org/10.1016/j.jasrep.2016.06.015>
+
+</div>
+
+<div id="ref-scerriCanLithicAttribute2016" class="csl-entry">
+
+Scerri, E. M. L., Gravina, B., Blinkhorn, J., & Delagnes, A. (2016). Can
+Lithic Attribute Analyses Identify Discrete Reduction Trajectories? A
+Quantitative Study Using Refitted Lithic Sets. *Journal of
+Archaeological Method and Theory*, *23*(2), 669–691.
+<https://doi.org/10.1007/s10816-015-9255-x>
 
 </div>
 
