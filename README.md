@@ -58,6 +58,35 @@ International (CC BY-NC 4.0) license. For more details, see the
 
 ## **Overview of the experiments.**
 
+All flakes were produced using the mechanical flaking machine known
+“Igor” (Dibble and Rezek 2009; Li et al. 2023). This machine is composed
+of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
+is attached to a rod assembly with a steel hammer tip. On activation,
+the rod assembly extends downwards, hitting the glass core located below
+and mimicking the “follow through” action of a flint knapper. The hammer
+is beveled to a flat tip as described in previous experimental set ups.
+We used hemisphere, optically clear K9 glass cores commercially
+available from Schreiber glass. These half hemisphere cores have two
+surfaces: a flat surface roughly corresponding to the equator of the
+sphere with a diameter of 6, 8 or 10 cm (this surface serves as the
+percussion surface); and the curved exterior surface of the sphere, from
+which the flakes were detached. Despite being industrially manufactured,
+there is some variability in the initial size and weight of both types
+of cores. On average, the 6 cm diameter cores weighted 125.18 ± 7.68 g
+and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores
+weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and
+the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had
+an average height of 4.65 ± 0.2 cm.
+
+To standardize flake production, core holders were designed in FreeCAD
+1.0 (<https://www.freecad.org/>) and 3D‑printed. For each core size, one
+holder was designed to maintain a horizontal orientation, providing an
+AOB of 0°, whereas a second holder was designed to provide an AOB of
+20°. Three C‑clamps and a rectangular metal spacer were used to evenly
+press and immobilize the core, with a piece of leather placed between
+the metal spacer and the glass to cushion and improve pressure
+distribution.
+
  
 
 ## **Structure of the repository**
@@ -70,9 +99,11 @@ and output files, creating an orderly framework for managing the
 repository contents and supporting reproducible analysis.
 
 1)  The [docs](Repository-Data/docs) folder contains the documentation
-    required to understand the repository structure, the landmarking
-    protocol, and the variables included in the datasets. It also
-    includes the ViewBox template used for landmark placement
+    required to understand the repository structure. The
+    [landmarking_protocol](Repository-Data/docs/landmarking_protocol)
+    contains detailed information on the number of landmarks, order of
+    placement, and details on their csv storage files. It also includes
+    the ViewBox template used for landmark placement
     (Glass-flakes-surfaces.vbrx).  
     The file
     [naming_and_common_variables](Repository-Data/docs/naming_and_common_variables.md)

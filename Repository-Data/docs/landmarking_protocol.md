@@ -63,10 +63,19 @@ left platform lateral and ends at the right platform lateral.
 
 Additional surface detail was captured through 100 landmarks placed on
 the platform surface and 300 landmarks distributed across the dorsal and
-ventral surfaces (150 each). Together, this landmarking scheme provides
-a high‑resolution geometric representation of each flake, enabling
-detailed morphometric analyses and supporting reproducible digital
-workflows.
+ventral surfaces (150 each). To facilitate accurate surface landmark
+placement, landmarks were organized into groups within the ViewBox
+template according to the surface they represent. This organization
+simplifies landmark selection and helps ensure that each landmark is
+placed on the appropriate portion of the flake. Following the initial
+placement, surface semilandmarks were allowed to slide across the mesh
+to minimize bending energy relative to the reference specimen, thereby
+improving the geometric correspondence of surface configurations across
+flakes.
+
+Together, this landmarking scheme provides a high‑resolution geometric
+representation of each flake, enabling detailed morphometric analyses
+and supporting reproducible digital workflows.
 
 ![](../../images/E3050-8_landmarks.png)
 
