@@ -159,7 +159,7 @@ isosceles triangle that best fits into the length of a flake.
 
 **Description.** Results from applying the corresponding formula of the
 aproximate geometric figure to flake width and depopth.  
-**Units:** $mm^2$  
+**Units:** mm$^2$  
 **Column name:** Plat_surf_manual  
 **References**: Muller and Clarkson
 ([2016](#ref-mullerNewMethodAccurately2016))

@@ -101,7 +101,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ### **Platform surface**   
 **Description.** Results from applying the corresponding formula of the aproximate geometric figure to flake width and depopth.  
-**Units:** $mm^2$    
+**Units:** mm$^2$    
 **Column name:** Plat_surf_manual	
 **References**: @mullerNewMethodAccurately2016    
 
