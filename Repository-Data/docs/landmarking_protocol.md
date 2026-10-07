@@ -11,11 +11,27 @@
 
 - Fixed landmarks: 3.
 
-  - Point of percussion.
+  - Point of percussion (1).
 
-  - Left platform lateral.
+  - Left platform lateral (2).
 
-  - Right platform lateral.
+  - Right platform lateral (3).
+
+  - Left Interior Platform Outline (4 to 13).
+
+  - Exterior Platform Outline (14 to 33).
+
+  - Right Interior Platform Outline (34 to 43).
+
+  - Flake Edge Landmarks (44 to 143).
+
+  - Platform surface (144 to 243).
+
+  - Ventral surface (244 to 393).
+
+  - Dorsal surface (394 to 543).
+
+ 
 
 ### **Description of the landmarking protocol**
 
