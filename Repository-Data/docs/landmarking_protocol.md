@@ -74,12 +74,12 @@ workflows.
 
 ## **Overview of csv files containing landmarks coordinates**
 
-All landmarks coordinates are stored in the [Landmarks](Landmarks)
+All landmarks coordinates are stored in the [Landmarks](../Landmarks)
 folder. This folder provides the coordinates in tow manners.
 
 First, the
-[Hemisphere-flakes-landmarks.csv](Hemisphere-flakes-landmarks.csv) file
-provides all landmarks of all flakes in a single csv file.
+[Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv)
+file provides all landmarks of all flakes in a single csv file.
 
 The Landmarks folder includes the Hemisphere-flakes-landmarks.csv file,
 which stores all landmark coordinates for the mechanically produced

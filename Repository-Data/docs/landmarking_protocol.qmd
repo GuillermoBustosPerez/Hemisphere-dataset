@@ -60,8 +60,8 @@ Additional surface detail was captured through 100 landmarks placed on the platf
 
 ## **Overview of csv files containing landmarks coordinates**   
 
-All landmarks coordinates are stored in the [Landmarks](Landmarks) folder. This folder provides the coordinates in tow manners. 
+All landmarks coordinates are stored in the [Landmarks](../Landmarks) folder. This folder provides the coordinates in tow manners. 
 
-First, the [Hemisphere-flakes-landmarks.csv](Hemisphere-flakes-landmarks.csv) file provides all landmarks of all flakes in a single csv file.   
+First, the [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) file provides all landmarks of all flakes in a single csv file.   
 
 The Landmarks folder includes the Hemisphere-flakes-landmarks.csv file, which stores all landmark coordinates for the mechanically produced flakes. Each entry specifies the flake identifier, landmark index, landmark group, and its x, y, and z coordinates. A subfolder named one-csv-per-flake contains individual files for each flake, allowing direct access to their corresponding landmark configurations.
