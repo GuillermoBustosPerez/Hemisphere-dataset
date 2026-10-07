@@ -17,6 +17,8 @@
 
   - Right platform lateral (3).
 
+- Curve landmarks: 140.
+
   - Left Interior Platform Outline (4 to 13).
 
   - Exterior Platform Outline (14 to 33).
@@ -24,6 +26,8 @@
   - Right Interior Platform Outline (34 to 43).
 
   - Flake Edge Landmarks (44 to 143).
+
+- Surface landmarks: 400.
 
   - Platform surface (144 to 243).
 
