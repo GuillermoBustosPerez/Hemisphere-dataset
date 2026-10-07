@@ -64,4 +64,17 @@ All landmarks coordinates are stored in the [Landmarks](../Landmarks) folder. Th
 
 First, the [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) file provides all landmarks of all flakes in a single csv file.   
 
-The Landmarks folder includes the Hemisphere-flakes-landmarks.csv file, which stores all landmark coordinates for the mechanically produced flakes. Each entry specifies the flake identifier, landmark index, landmark group, and its x, y, and z coordinates. A subfolder named one-csv-per-flake contains individual files for each flake, allowing direct access to their corresponding landmark configurations.
+The Landmarks folder includes the Hemisphere-flakes-landmarks.csv file, which stores all landmark coordinates for the mechanically produced flakes. Each entry specifies the flake identifier, landmark index, landmark group, and its x, y, and z coordinates. A subfolder named one-csv-per-flake contains individual files for each flake, allowing direct access to their corresponding landmark configurations.   
+
+\ 
+
+```{r}
+#| message: false
+#| warning: false
+library(tidyverse)
+all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
+head(all_landmarks) %>% kableExtra::kable()
+```
+\  
+
+The column squid__squid corresponds to the flake identifier. Column lm_no corresponds to the indexing of the landmark. The column Landmark refers to the digitized portion, and x, y and z correspond to the coordinates.   

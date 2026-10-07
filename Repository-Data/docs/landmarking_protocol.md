@@ -87,3 +87,27 @@ flakes. Each entry specifies the flake identifier, landmark index,
 landmark group, and its x, y, and z coordinates. A subfolder named
 one-csv-per-flake contains individual files for each flake, allowing
 direct access to their corresponding landmark configurations.
+
+ 
+
+``` r
+library(tidyverse)
+all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
+head(all_landmarks) %>% kableExtra::kable()
+```
+
+| squid\_\_squid | lm_no | Landmark | x | y | z |
+|:---|---:|:---|---:|---:|---:|
+| E3050-10 | 1 | Point of percussion | 2.981500 | -0.143200 | 10.30970 |
+| E3050-10 | 2 | Left platform side | -3.386000 | 13.696200 | 8.51370 |
+| E3050-10 | 3 | Right platform side | 4.577200 | -7.744200 | 9.94910 |
+| E3050-10 | 4 | Left Interior Platform Outline | 2.981500 | -0.143200 | 10.30970 |
+| E3050-10 | 5 | Left Interior Platform Outline | 2.439555 | 1.588315 | 10.27134 |
+| E3050-10 | 6 | Left Interior Platform Outline | 2.132067 | 3.292187 | 10.42528 |
+
+ 
+
+The column squid\_\_squid corresponds to the flake identifier. Column
+lm_no corresponds to the indexing of the landmark. The column Landmark
+refers to the digitized portion, and x, y and z correspond to the
+coordinates.
