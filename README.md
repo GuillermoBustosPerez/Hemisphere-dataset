@@ -99,12 +99,14 @@ and output files, creating an orderly framework for managing the
 repository contents and supporting reproducible analysis.
 
 1)  The [docs](Repository-Data/docs) folder contains the documentation
-    required to understand the repository structure. The
+    required to understand the repository structure.  
+    The
     [landmarking_protocol](Repository-Data/docs/landmarking_protocol)
-    contains detailed information on the number of landmarks, order of
-    placement, and details on their csv storage files. It also includes
-    the ViewBox template used for landmark placement
-    (Glass-flakes-surfaces.vbrx).  
+    provides detailed documentation of the landmarking workflow,
+    including the number and organization of landmarks, their order of
+    placement, and the structure used to store landmark coordinates
+    within the CSV files. It also includes the ViewBox template used for
+    landmark placement (Glass-flakes-surfaces.vbrx).  
     The file
     [naming_and_common_variables](Repository-Data/docs/naming_and_common_variables.md)
     documents the naming conventions used throughout the repository,
