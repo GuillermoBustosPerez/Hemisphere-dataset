@@ -74,19 +74,18 @@ workflows.
 
 ## **Overview of csv files containing landmarks coordinates**
 
-All landmarks coordinates are stored in the [Landmarks](../Landmarks)
-folder. This folder provides the coordinates in tow manners.
+All landmark coordinates are stored in the [Landmarks](../Landmarks)
+folder and are available in two complementary formats to facilitate both
+large‑scale analyses and individual specimen inspection.
 
-First, the
+The file
 [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv)
-file provides all landmarks of all flakes in a single csv file.
-
-The Landmarks folder includes the Hemisphere-flakes-landmarks.csv file,
-which stores all landmark coordinates for the mechanically produced
-flakes. Each entry specifies the flake identifier, landmark index,
-landmark group, and its x, y, and z coordinates. A subfolder named
-one-csv-per-flake contains individual files for each flake, allowing
-direct access to their corresponding landmark configurations.
+contains the complete landmark dataset for all mechanically produced
+flakes in a single table. The column \*squid\_\_squid\* corresponds to
+the unique flake identifier. The column *lm_no* stores the landmark
+index, while *Landmark* specifies the landmark group or digitized
+anatomical feature. The columns x, y, and z contain the
+three‑dimensional coordinates of each landmark.
 
  
 
@@ -107,7 +106,8 @@ head(all_landmarks) %>% kableExtra::kable()
 
  
 
-The column squid\_\_squid corresponds to the flake identifier. Column
-lm_no corresponds to the indexing of the landmark. The column Landmark
-refers to the digitized portion, and x, y and z correspond to the
-coordinates.
+For users interested in individual specimens, the subfolder
+[one-csv-per-flake](../Landmarks/one-csv-per-flake.) contains separate
+csv files for each flake. These files store the complete landmark
+configuration for a single specimen, allowing direct access without
+filtering the full dataset.
