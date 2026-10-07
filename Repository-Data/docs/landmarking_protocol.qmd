@@ -69,7 +69,8 @@ The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landma
 ```{r}
 #| message: false
 #| warning: false
-#| tbl.cap: "Example of the table containing all landmarks of the mechanically produced flakes"
+#| label: tbl-head_all_lmks
+#| tbl-cap: "Example of the table containing all landmarks of the mechanically produced flakes"
 library(tidyverse)
 all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
 head(all_landmarks) %>% kableExtra::kable()

@@ -95,6 +95,13 @@ all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
 head(all_landmarks) %>% kableExtra::kable()
 ```
 
+<div id="tbl-head_all_lmks">
+
+Table 1: Example of the table containing all landmarks of the
+mechanically produced flakes
+
+<div class="cell-output-display">
+
 | squid\_\_squid | lm_no | Landmark | x | y | z |
 |:---|---:|:---|---:|---:|---:|
 | E3050-10 | 1 | Point of percussion | 2.981500 | -0.143200 | 10.30970 |
@@ -103,6 +110,10 @@ head(all_landmarks) %>% kableExtra::kable()
 | E3050-10 | 4 | Left Interior Platform Outline | 2.981500 | -0.143200 | 10.30970 |
 | E3050-10 | 5 | Left Interior Platform Outline | 2.439555 | 1.588315 | 10.27134 |
 | E3050-10 | 6 | Left Interior Platform Outline | 2.132067 | 3.292187 | 10.42528 |
+
+</div>
+
+</div>
 
  
 
