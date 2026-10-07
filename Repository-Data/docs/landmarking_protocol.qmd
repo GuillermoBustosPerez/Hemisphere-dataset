@@ -7,6 +7,12 @@ link-citations: true
 linkcolor: blue
 ---
 
+```{r}
+#| include: false
+library(tidyverse)
+```
+
+
 ## **Summary of landmarking protocol**   
 
 - Software for landmarking:  ViewBox v4.1.5.2    
@@ -62,7 +68,7 @@ Additional surface detail was captured through 100 landmarks placed on the platf
 
 All landmark coordinates are stored in the [Landmarks](../Landmarks) folder and are available in two complementary formats to facilitate both large‑scale analyses and individual specimen inspection.
 
-The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) contains the complete landmark dataset for all mechanically produced flakes in a single table. The column *squid__squid* corresponds to the unique flake identifier. The column *lm_no* stores the landmark index, while *Landmark* specifies the landmark group or digitized anatomical feature. The columns x, y, and z contain the three‑dimensional coordinates of each landmark. 
+The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) contains the complete landmark dataset for all mechanically produced flakes in a single table. The column *squid__squid* corresponds to the unique flake identifier. The column *lm_no* stores the landmark index, while *Landmark* specifies the landmark group or digitized feature. The columns x, y, and z contain the three‑dimensional coordinates of each landmark. 
 
 \ 
 
@@ -70,11 +76,24 @@ The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landma
 #| message: false
 #| warning: false
 #| label: tbl-head_all_lmks
-#| tbl-cap: "Example of the table containing all landmarks of the mechanically produced flakes"
-library(tidyverse)
+#| tbl-cap: "Initial rows of the csv file containing all landmarks of the mechanically produced flakes"
 all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
 head(all_landmarks) %>% kableExtra::kable()
 ```
 \  
 
-For users interested in individual specimens, the subfolder [one-csv-per-flake](../Landmarks/one-csv-per-flake.) contains separate csv files for each flake. These files store the complete landmark configuration for a single specimen, allowing direct access without filtering the full dataset.  
+For users interested in individual specimens, the subfolder [one-csv-per-flake](../Landmarks/one-csv-per-flake.) contains separate csv files for each flake. These files store the complete landmark configuration for a single specimen, allowing direct access without filtering the full dataset. 
+
+The individual csv files contain the column *Landmark*, which specifies the landmark group or digitized feature, and the columns x, y, and z which contain the three‑dimensional coordinates of each landmark. 
+
+\ 
+
+```{r}
+#| message: false
+#| warning: false
+#| label: tbl-head_E3061_8_lmks
+#| tbl-cap: "Example of the individual landmark file"
+flake_landmarks <- read.csv("../Landmarks/one-csv-per-flake/E3061-8.csv")
+head(flake_landmarks) %>% kableExtra::kable()
+```
+

@@ -84,20 +84,19 @@ contains the complete landmark dataset for all mechanically produced
 flakes in a single table. The column \*squid\_\_squid\* corresponds to
 the unique flake identifier. The column *lm_no* stores the landmark
 index, while *Landmark* specifies the landmark group or digitized
-anatomical feature. The columns x, y, and z contain the
-three‑dimensional coordinates of each landmark.
+feature. The columns x, y, and z contain the three‑dimensional
+coordinates of each landmark.
 
  
 
 ``` r
-library(tidyverse)
 all_landmarks <- read.csv("../Landmarks/Hemisphere-flakes-landmarks.csv")
 head(all_landmarks) %>% kableExtra::kable()
 ```
 
 <div id="tbl-head_all_lmks">
 
-Table 1: Example of the table containing all landmarks of the
+Table 1: Initial rows of the csv file containing all landmarks of the
 mechanically produced flakes
 
 <div class="cell-output-display">
@@ -122,3 +121,33 @@ For users interested in individual specimens, the subfolder
 csv files for each flake. These files store the complete landmark
 configuration for a single specimen, allowing direct access without
 filtering the full dataset.
+
+The individual csv files contain the column *Landmark*, which specifies
+the landmark group or digitized feature, and the columns x, y, and z
+which contain the three‑dimensional coordinates of each landmark.
+
+ 
+
+``` r
+flake_landmarks <- read.csv("../Landmarks/one-csv-per-flake/E3061-8.csv")
+head(flake_landmarks) %>% kableExtra::kable()
+```
+
+<div id="tbl-head_E3061_8_lmks">
+
+Table 2: Example of the individual landmark file
+
+<div class="cell-output-display">
+
+| Landmark                       |          x |         y |        z |
+|:-------------------------------|-----------:|----------:|---------:|
+| Point of percussion            | -0.4672000 | -3.447700 | 36.37770 |
+| Left platform side             | -1.8102000 | -8.422800 | 36.11450 |
+| Right platform side            | -3.2276000 |  4.294100 | 39.17070 |
+| Left Interior Platform Outline | -0.4672000 | -3.447700 | 36.37770 |
+| Left Interior Platform Outline | -0.5220880 | -4.083781 | 36.29249 |
+| Left Interior Platform Outline | -0.5962007 | -4.650998 | 36.24135 |
+
+</div>
+
+</div>
