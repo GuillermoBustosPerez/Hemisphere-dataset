@@ -80,6 +80,12 @@ weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and
 the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had
 an average height of 4.65 ± 0.2 cm.
 
+ 
+
+![](images/detachment_flake.png)
+
+ 
+
 To standardize flake production, core holders were designed in FreeCAD
 1.0 (<https://www.freecad.org/>) and 3D‑printed. For each core size, one
 holder was designed to maintain a horizontal orientation, providing an
