@@ -22,6 +22,14 @@ l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain
 
 ## **Manually recorded variables.**
 
+### **Termination**
+
+**Description**. Ending of the flake. Possibilities are *feather*,
+*step*, *hinge* and *plunging*.  
+**Units**: character.  
+**References**: Cotterell and Kamminga
+([1987](#ref-cotterellFormationFlakes1987))
+
 ### **Platform depth (PD).**
 
 **Description.** Measured with a digital caliper (precision of 0.01 mm)
@@ -228,6 +236,13 @@ Bustos-Pérez, G., & McPherron, S. P. (2026). The Rules are the Rules.
 Consistency of Drivers of Flake Size and Shape in Mechanical Flaking
 Experiments. *Lithic Technology*, 1–17.
 <https://doi.org/10.1080/01977261.2026.2732584>
+
+</div>
+
+<div id="ref-cotterellFormationFlakes1987" class="csl-entry">
+
+Cotterell, B., & Kamminga, J. (1987). The Formation of Flakes. *American
+Antiquity*, *52*(4), 675–708. <https://doi.org/10.2307/281378>
 
 </div>
 

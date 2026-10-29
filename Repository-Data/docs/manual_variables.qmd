@@ -24,8 +24,12 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   
 ## **Manually recorded variables.**    
 
-### **Platform depth (PD).** 
+### **Termination**    
+**Description**. Ending of the flake. Possibilities are *feather*, *step*, *hinge* and *plunging*.    
+**Units**: character.   
+**References**: @cotterellFormationFlakes1987   
 
+### **Platform depth (PD).**   
 **Description.** Measured with a digital caliper (precision of 0.01 mm) from the point of percussion to the exterior surface of the platform immediate opposite.   
 **Units:** mm.  
 **References**: @dibble1995e; @dibbleIntroducingNewExperimental2009; @dibbleEffectHammerMass1995    
