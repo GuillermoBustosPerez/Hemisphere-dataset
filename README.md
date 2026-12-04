@@ -5,9 +5,9 @@
 **Authors:**
 
 - Guillermo Busto-Pérez $`^{1,2,3}`$  
-- Shannon Patrick McPherron $`^{1}`$
+- Shannon P. McPherron $`^{1}`$
 
-$`^1`$ Departament of Human Origins, Max Planck Institute for
+$`^1`$ Department of Human Origins, Max Planck Institute for
 Evolutionary Anthropology, Leipzig, Germany. Email:
 <guillermo.willbustos@gmail.com>;  
 $`^2`$ Institut Català de Paleoecologia Humana i Evolució Social
@@ -56,13 +56,12 @@ International (CC BY-NC 4.0) license. For more details, see the
 
  
 
-## **Overview of the experiments.**
+## **Overview of the experiments**
 
 All flakes were produced using the mechanical flaking machine known
 “Igor” ([Dibble and Rezek
 2009](#ref-dibbleIntroducingNewExperimental2009); [Li et al.
-2023](#ref-liSynthesisDibbleControlled2023)). This machine is composed
-of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
+2023](#ref-liSynthesisDibbleControlled2023)). This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
 is attached to a rod assembly with a steel hammer tip. On activation,
 the rod assembly extends downwards, hitting the glass core located below
 and mimicking the “follow through” action of a flint knapper. The hammer
@@ -74,7 +73,7 @@ sphere with a diameter of 6, 8 or 10 cm (this surface serves as the
 percussion surface); and the curved exterior surface of the sphere, from
 which the flakes were detached. Despite being industrially manufactured,
 there is some variability in the initial size and weight of both types
-of cores. On average, the 6 cm diameter cores weighted 125.18 ± 7.68 g
+of cores. On average, the 6 cm diameter cores weighed 125.18 ± 7.68 g
 and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores
 weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and
 the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had
@@ -160,7 +159,7 @@ repository contents and supporting reproducible analysis.
     recording protocols, measurement units, and variable definitions.  
     The file
     [digital_variables](Repository-Data/docs/digital_variables.md)
-    detailed documentation for all digitally extracted variables. For
+    details documentation for all digitally extracted variables. For
     each variable, the documentation includes its description, unit of
     measurement, the landmarks and landmark indices used in the
     calculation, and direct links to the corresponding R or Python
@@ -173,7 +172,7 @@ repository contents and supporting reproducible analysis.
     measurements, while Hemi_digital_data.csv contains exclusively
     digitally extracted variables. “Hemi_unified_data.csv” integrates
     both sources into a single table, providing a consolidated dataset
-    for downstream data processing. The scanns_metadata contains all
+    for downstream data processing. The scans_metadata contains all
     information relative to scan quality.
 
 3)  The [Landmarks](Repository-Data/Landmarks) folder includes the
@@ -208,7 +207,7 @@ repository contents and supporting reproducible analysis.
 
  
 
-## **Versioning.**
+## **Versioning**
 
 The use of 3D meshes and landmark data creates opportunities to
 continuously develop, test, and refine new variables and analytical
@@ -233,7 +232,7 @@ analytical tools become available.
 
  
 
-## **Citation.**
+## **Citation**
 
 The repository is currently maintained as a private GitHub repository.
 Upon acceptance of the manuscript, it will be deposited in Zenodo and

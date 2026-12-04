@@ -10,18 +10,18 @@ linkcolor: blue
 **Authors:**    
 
   * Guillermo Busto-Pérez $^{1,2,3}$  
-  * Shannon Patrick McPherron $^{1}$    
+  * Shannon P. McPherron $^{1}$    
 
-$^1$ Departament of Human Origins, Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;    
+$^1$ Department of Human Origins, Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;    
 $^2$ Institut Català de Paleoecologia Humana i Evolució Social (IPHES-CERCA), Zona Educacional 4, Campus Sescelades URV (Edifici W3), 43007 Tarragona, Spain.     
 $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain     
 
 **Corresponding Author**:   
-  
+
   * Guillermo Bustos-Pérez   
   * guillermo.willbustos@gmail.com   
   * ORCID: 0000-0002-1089-818X     
-  
+
 ## **Manually recorded variables.**    
 
 ### **Termination**    
@@ -55,7 +55,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **References**: @debenathHandbookPaleolithicTypology1994; @dibble1995e; @dogandzicEdgeLengthSurface2015   
 
 ### **Maximum flake thickness.**    
-**Description.** Measured with a digital caliper (precision of 0.01 mm) at any point of the flake.  
+**Description.** Measured with a digital caliper (precision of 0.01 mm) at the thickest point of the flake.  
 **Units:** mm.   
 **References**: @bordes1961b; @bustos-perezRulesAreRules2026; @debenathHandbookPaleolithicTypology1994; @gonzalez-molinaDistinguishingDiscoidCentripetal2020; @scerriCanLithicAttribute2016   
 
@@ -104,7 +104,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **References**: @mullerNewMethodAccurately2016    
 
 ### **Platform surface**   
-**Description.** Results from applying the corresponding formula of the aproximate geometric figure to flake width and depopth.  
+**Description.** Results from applying the corresponding formula of the aproximate geometric figure to flake width and depth.  
 **Units:** $mm^2$    
 **Column name:** Plat_surf_manual	
 **References**: @mullerNewMethodAccurately2016    
@@ -115,7 +115,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Column name:** time_diff		
 
 ### **Number of scars**   
-**Description.** Number of scars.   
+**Description.** Number of flake scars.
 **Units:** integer    
 **Column name:** scars	
 **References**: @bustos-perezWhatLiesLevallois2023; @gonzalez-molinaDistinguishingDiscoidCentripetal2020; @scerriCanLithicAttribute2016   

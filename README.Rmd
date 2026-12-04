@@ -21,7 +21,7 @@ knitr::opts_chunk$set(echo = TRUE)
 **Authors:**    
 
   * Guillermo Busto-Pérez $^{1,2,3}$  
-  * Shannon Patrick McPherron $^{1}$    
+  * Shannon P. McPherron $^{1}$    
 
 $^1$ Departament of Human Origins, Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;    
 $^2$ Institut Català de Paleoecologia Humana i Evolució Social (IPHES-CERCA), Zona Educacional 4, Campus Sescelades URV (Edifici W3), 43007 Tarragona, Spain.     
@@ -51,9 +51,9 @@ The following data and code is publish under a Non Commercial 4.0 International 
 
 \ 
 
-## **Overview of the experiments.**   
+## **Overview of the experiments**   
 
-All flakes were produced using the mechanical flaking machine known “Igor” [@dibbleIntroducingNewExperimental2009; @liSynthesisDibbleControlled2023]. This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder is attached to a rod assembly with a steel hammer tip. On activation, the rod assembly extends downwards, hitting the glass core located below and mimicking the “follow through” action of a flint knapper. The hammer is beveled to a flat tip as described in previous experimental set ups. We used hemisphere, optically clear K9 glass cores commercially available from Schreiber glass. These half hemisphere cores have two surfaces: a flat surface roughly corresponding to the equator of the sphere with a diameter of 6, 8 or 10 cm (this surface serves as the percussion surface); and the curved exterior surface of the sphere, from which the flakes were detached. Despite being industrially manufactured, there is some variability in the initial size and weight of both types of cores. On average, the 6 cm diameter cores weighted 125.18 ± 7.68 g and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had an average height of 4.65 ± 0.2 cm.   
+All flakes were produced using the mechanical flaking machine known “Igor” [@dibbleIntroducingNewExperimental2009; @liSynthesisDibbleControlled2023]. This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder is attached to a rod assembly with a steel hammer tip. On activation, the rod assembly extends downwards, hitting the glass core located below and mimicking the “follow through” action of a flint knapper. The hammer is beveled to a flat tip as described in previous experimental set ups. We used hemisphere, optically clear K9 glass cores commercially available from Schreiber glass. These half hemisphere cores have two surfaces: a flat surface roughly corresponding to the equator of the sphere with a diameter of 6, 8 or 10 cm (this surface serves as the percussion surface); and the curved exterior surface of the sphere, from which the flakes were detached. Despite being industrially manufactured, there is some variability in the initial size and weight of both types of cores. On average, the 6 cm diameter cores weighed 125.18 ± 7.68 g and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had an average height of 4.65 ± 0.2 cm.   
 
 \ 
 
@@ -103,7 +103,7 @@ The file [digital_variables](Repository-Data/docs/digital_variables.md) detailed
 
 \ 
 
-## **Versioning.**   
+## **Versioning**   
 
 The use of 3D meshes and landmark data creates opportunities to continuously develop, test, and refine new variables and analytical routines for lithic studies, while also facilitating the incorporation of additional mechanically produced flakes as they become available. For this reason, the repository has been designed as a dynamic resource that follows the FAIR principles and employs a three‑level versioning system.   
 
@@ -115,7 +115,7 @@ The use of 3D meshes and landmark data creates opportunities to continuously dev
  
 \ 
 
-## **Citation.**   
+## **Citation**   
 
 The repository is currently maintained as a private GitHub repository. Upon acceptance of the manuscript, it will be deposited in Zenodo and assigned a persistent DOI, ensuring long‑term accessibility and citation of the dataset.  
 

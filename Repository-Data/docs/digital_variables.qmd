@@ -8,14 +8,14 @@ format: gfm
 **Authors:**    
 
   * Guillermo Busto-Pérez $^{1,2,3}$  
-  * Shannon Patrick McPherron $^{1}$    
+  * Shannon P. McPherron $^{1}$    
 
-$^1$ Departament of Human Origins, Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;    
+$^1$ Department of Human Origins, Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;    
 $^2$ Institut Català de Paleoecologia Humana i Evolució Social (IPHES-CERCA), Zona Educacional 4, Campus Sescelades URV (Edifici W3), 43007 Tarragona, Spain.     
 $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’Art, Avinguda de Catalunya 35, 43002 Tarragona, Spain     
 
 **Corresponding Author**:   
-  
+
   * Guillermo Bustos-Pérez   
   * guillermo.willbustos@gmail.com   
   * ORCID: 0000-0002-1089-818X     
@@ -28,10 +28,10 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Units:** mm.   
 **Index of landmarks used:** 2 and 3.   
 **Name of landmarks used:** 
-  
+
   - Left platform side.   
   - Right platform side.   
-  
+
 **Function:** [pw_digital](../r-python functions/pw_digital.R)   
 
 ### **Platform depth.**     
@@ -50,7 +50,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ### **Maximum platform depth.**    
 
-**Description.** Greatest perpendicular distance (relative to platform width) between the interior platform curves and the exterior platform curve. Both the interior curves and the exterior platform curve are resampled to 300 equidistant points.     
+**Description.** Greatest perpendicular distance (relative to platform width) between the interior platform curves and the exterior platform curve. Both of the interior curves and the exterior platform curve are resampled to 300 equidistant points.     
 **Units**: mm.    
 **Index of landmarks used**: 1, 2, 3 and 14 to 33.     
 
@@ -65,7 +65,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ### **Box platform depth.**    
 
-**Description.** Identifies the most distant point on the exterior platform curve and extends the platform‑depth vector accordingly. The platform‑depth vector, which is perpendicular to platform width, is then extended until it forms a 90º angle with this selected exterior‑curve point. The new length of platform depth, measured from the point of percussion to the extended point is calculated.     
+**Description.** Identifies the most distant point on the exterior platform curve and extends the platform‑depth vector accordingly. The platform‑depth vector, which is perpendicular to platform width, is then extended until it forms a 90º angle with this selected exterior‑curve point. The platform depth is  measured from the point of percussion to the extended point.     
 **Units**: mm.   
 **Index of landmarks used**: 1, 2, 3 and 14 to 33.    
 
@@ -91,14 +91,14 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 **Function**: [psia](../r-python functions/psia.R)     
 
-### **Platform perimeter.** 
+### **Platform area.** 
 
 **Description.** Calculated as the area enclosed by the convex hull defined by the three platform curve segments, which include the left interior curve, the right interior curve, and the exterior platform curve. This approach uses the full perimeter geometry to provide a measurement of platform size that is independent of platform topography and captures the overall extent of the platform surface.      
 **Units**: $$mm^2$$.  
 **Index of landmarks used**: used: 4 to 43.   
 
 **Names of landmarks used**:   
-  
+
   - Left interior platform curve.   
   - Exterior platform curve.    
   - Right interior platform curve.     
@@ -121,7 +121,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 ### **Bilateral Platform Angle (BPA).** 
 
-**Description.** A modified version of the original proposal(Pop et al. 2017), it is calculated using three vectors derived from the landmark configuration. The first corresponds to platform depth and originates at the point of percussion. The second vector extends from the left platform landmark to the tenth landmark along the left side of the edge, and the third extends from the right platform landmark to the tenth landmark along the right side of the edge. BPA is defined as the average of the angles formed between the platform‑depth vector and each of the two edge vectors.   
+**Description.** A modified version of the original proposal (Pop et al. 2017), it is calculated using three vectors derived from the landmark configuration. The first corresponds to platform depth and originates at the point of percussion. The second vector extends from the left platform landmark to the tenth landmark along the left side of the edge, and the third extends from the right platform landmark to the tenth landmark along the right side of the edge. BPA is defined as the average of the two angles formed between the platform‑depth vector and each of the two edge vectors.   
 **Units**: degrees.   
 **Index of landmarks used**: 1, 2, 3; 14 to 33; and 53 and 134.     
 
@@ -157,7 +157,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 
 **Function**: [edge-mean-absolute-curvature](../r-python functions/edge-mean-absolute-curvature.R)   
 
-### **Flake perimeter.**    
+### **Flake area.**    
 
 **Description.** Computed by projecting all perimeter landmarks (edge curve and exterior platform curve) onto a best‑fit 2D plane derived from an SVD regression of the 3D coordinates. The projected points form a closed polygon whose area is calculated using the shoelace algorithm.      
 **Units**: $$mm^2$$    
@@ -220,9 +220,9 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
   - Left platform side.  
   - Right platform side.  
   - Flake edge.   
-  
+
 **Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
-  
+
 ### **Axial width.**    
 
 **Description.** Uses the same procedure than the long-axis width, but taking as a reference the axial length to generate the midpoint and corresponding perpendicular line.    
@@ -238,7 +238,7 @@ $^3$ Universitat Rovira i Virgili, Departament d’Història i Història de l’
 **Function**: [flake_measurements](../r-python functions/flake_measurements.R)    
 
 ### **Box width.**    
-**Description.** Uses the same procedure than the long-axis width, but taking as a reference the box length to generate the midpoint and corresponding perpendicular line.   
+**Description.** Uses the same procedure as the long-axis width, but taking as a reference the box length to generate the midpoint and corresponding perpendicular line.   
 **Units**: mm.   
 **Index of landmarks used**: 1, 2, 3; and 53 and 134.  
 **Names of landmarks used**:  

@@ -4,7 +4,7 @@
 **Authors:**
 
 - Guillermo Busto-Pérez $^{1,2,3}$  
-- Shannon Patrick McPherron $^{1}$
+- Shannon P. McPherron $^{1}$
 
 $^1$ Departament of Human Origins, Max Planck Institute for Evolutionary
 Anthropology, Leipzig, Germany. Email: guillermo.willbustos@gmail.com;  

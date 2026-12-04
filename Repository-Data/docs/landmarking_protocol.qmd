@@ -70,7 +70,7 @@ Together, this landmarking scheme provides a high‑resolution geometric represe
 
 All landmark coordinates are stored in the [Landmarks](../Landmarks) folder and are available in two complementary formats to facilitate both large‑scale analyses and individual specimen inspection.
 
-The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) contains the complete landmark dataset for all mechanically produced flakes in a single table. The column *squid__squid* corresponds to the unique flake identifier. The column *lm_no* stores the landmark index, while *Landmark* specifies the landmark group or digitized feature. The columns x, y, and z contain the three‑dimensional coordinates of each landmark. 
+The file [Hemisphere-flakes-landmarks.csv](../Landmarks/Hemisphere-flakes-landmarks.csv) contains the complete landmark dataset for all mechanically produced flakes in a single table. The column *squid* corresponds to the unique flake identifier. The column *lm_no* stores the landmark index, while *Landmark* specifies the landmark group or digitized feature. The columns x, y, and z contain the three‑dimensional coordinates of each landmark. 
 
 \ 
 
