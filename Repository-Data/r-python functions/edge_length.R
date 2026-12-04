@@ -21,10 +21,10 @@ Edge_Length <- data.frame(
 )
 
 #### Loop over each unique flake
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   tem_data <- data.frame(

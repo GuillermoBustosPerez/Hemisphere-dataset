@@ -36,10 +36,6 @@ compute_thickness <- function(lm_df, ventral_idx, dorsal_idx) {
   )
 }
 
-##### Load the landmarks ####
-landmarks <- read.csv("E:/00 Current Research/Hemisphere-EPAPD scans/Flake Scans/Flake Landmarks/csv-surface-landmarks/Hemisphere-flakes-surface-landmarks.csv",
-                      sep = " ")
-
 #### Start empty df to store results 
 thick_measurements = data.frame(
   "squid" = character(),
@@ -48,9 +44,9 @@ thick_measurements = data.frame(
 )
 
 #### loop over each of the landmarks to get the measurements ###
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   results_thick <- compute_thickness(landmarks2, 244:393, 394:543)

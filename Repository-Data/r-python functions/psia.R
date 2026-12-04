@@ -19,9 +19,9 @@ psia_values = data.frame(
 )
 
 
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   point_of_percussion = t(landmarks2[1,])
@@ -41,6 +41,8 @@ for (i in unique(landmarks$squid__squid)) {
   psia_values <- rbind(psia_values, temp_df)
   rm(temp_df)
   }
+
+Digital_data <- merge(Digital_data, psia_values, by = "squid")
 
 rm(list = setdiff(ls(), c("Data", "Data0", 
                           "Flakes_GPA", 

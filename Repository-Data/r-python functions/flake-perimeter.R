@@ -45,10 +45,10 @@ Surface_area_results <- data.frame(
   Surface_area = numeric()
 )
 
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   tem_data <- data.frame(

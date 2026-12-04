@@ -351,9 +351,9 @@ compute_flake_measures <- function(landmarks) {
 
 
 ##### Calculate for the complete set of landmarks ####
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   results_measures <- compute_flake_lengths(landmarks2)

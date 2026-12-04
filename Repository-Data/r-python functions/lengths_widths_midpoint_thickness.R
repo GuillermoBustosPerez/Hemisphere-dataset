@@ -1,14 +1,20 @@
-library(Rvcg); library(rgl); library(tidyverse)
-### --- Paths & IDs -----------------------------------------------------------
-mesh_folder      <- "E:/00 Current Research/Hemisphere-EPAPD scans/Flake Scans/Decimated Scans/"
-landmarks_folder <- "E:/00 Current Research/Hemisphere-EPAPD scans/Flake Scans/Flake Landmarks/csv-surface-landmarks/one-csv-per-flake/"
-mesh_id          <- "E3101-10"
-# Good flake for images "E3052-20"
+flake_measurements = data.frame(
+  "squid" = character(),
+  "box_length" = numeric(),
+  "axial_length" = numeric(),
+  "max_length" = numeric(),
+  
+  "box_width" = numeric(),
+  "axial_width" = numeric(),
+  "longax_width" = numeric(),
+  
+  "box_thick" = numeric(),
+  "axial_thick" = numeric(),
+  "longax_thick" = numeric()
+  
+)
 
-### --- Load data -------------------------------------------------------------
-lm_coords0 <- read.csv(paste0(landmarks_folder, mesh_id, ".csv"))
-landmarks  <- as.matrix(lm_coords0[, 2:4])
-
+#### Function to extract flake measurements form landmarks ####
 compute_flake_measures <- function(landmarks) {
   
   landmarks <- as.matrix(landmarks)
@@ -340,140 +346,37 @@ compute_flake_measures <- function(landmarks) {
   )
 }
 
-res_measures <- compute_flake_measures(landmarks)
 
-res_measures$box$width_box
-res_measures$midpoint_thickness$longax
-
-res_measures$midpoint_thickness$box$thickness
-res_measures$midpoint_thickness$longax$thickness
-res_measures$midpoint_thickness$axial$thickness
-
-#### Add coordinates to the new landmarks ####
-Points <- rbind(lm_coords0, 
-                c("Axial length point", res_measures$axial$point),
-                c("Long axis point", res_measures$longax$point)) %>% 
-  mutate(x = as.numeric(x),
-         y = as.numeric(y),
-         z = as.numeric(z))
-
-group_map <- list(
-  "Fixed"              = 1,
-  "Platform laterals"  = 2:3,
-  "Left Interior Curve"= 4:13,
-  "Exterior Curve"     = 14:33,
-  "Right Interior Curve"=34:43,
-  "Edge"               = 44:143,
-  "Platform surface"   = 144:243,
-  "Ventral surface"    = 244:393,
-  "Dorsal surface"     = 394:543,
-  "Axial length point" = 544,
-  "Long axis point"    = 545
-)
-
-Points$Landmarks <- NA
-for (grp in names(group_map)) {
-  Points$Landmarks[group_map[[grp]]] <- grp
-}
-
-Points$Landmarks <- factor(
-  Points$Landmarks,
-  levels = names(group_map)
-)
-
-### --- Colors & radii ------------------
-lm_colors <- c(
-  "red", "black", "gray", "gray", "gray", "blue",
-  "gray", "gray", "gray", "purple", "green"
-)
-names(lm_colors) <- levels(Points$Landmarks)
-
-lm_radius <- c(
-  0.4, 0.4, 0, 0, 0, 0.1, 0, 0, 0, 0.4, 0.4
-)
-names(lm_radius) <- levels(Points$Landmarks)
-
-
-coords <- as.matrix(Points[, c("x", "y", "z")])
-
-### --- Mesh ------------------------------------------------------------------
-tmesh <- Morpho::file2mesh(paste0(mesh_folder, "/", mesh_id, ".ply"))
-tmesh <- vcgUpdateNormals(tmesh)
-
-### --- Visualization ----------------------------------------------------------
-open3d()
-bg3d("white")
-clear3d(type = "lights")
-light3d(ambient = "white", diffuse = "white", specular = "black")
-
-shade3d(
-  tmesh,
-  color = "grey85",
-  specular = "black",
-  shininess = 0,
-  alpha = 0.5
-)
-
-for (grp in levels(Points$Landmarks)) {
-  idx <- which(Points$Landmarks == grp)
-  spheres3d(
-    coords[idx, ],
-    radius = lm_radius[grp],
-    color  = lm_colors[grp],
-    alpha  = 1
+##### Calculate for the complete set of landmarks ####
+for (i in unique(landmarks$squid)) {
+  landmarks2 <- landmarks %>% 
+    filter(squid == i) %>%
+    select(matches("x|y|z"))
+  
+  results_measures <- compute_flake_measures(landmarks2)
+  
+  tem_data <- data.frame(
+    squid        = i,
+    box_length   = results_measures$box$length,
+    axial_length = results_measures$axial$length,
+    max_length   = results_measures$longax$length,
+    
+    box_width = results_measures$box$width_box,
+    axial_width = results_measures$axial$width_axial,
+    longax_width = results_measures$longax$width_longax,
+    
+    box_thick = results_measures$midpoint_thickness$box$thickness,
+    axial_thick = results_measures$midpoint_thickness$axial$thickness,
+    longax_thick = results_measures$midpoint_thickness$longax$thickness 
+    
   )
+  
+  flake_measurements <- rbind(flake_measurements, tem_data)
 }
 
-edge_lmks_resampled <- Morpho::resampleCurve(coords[44:143, ], 600, open = TRUE)
-points3d(edge_lmks_resampled, col="yellow", size=3)
-segments3d(
-  rbind(coords[2,1:3], coords[3,1:3]),
-  col = "black",
-  lwd = 4
-)
+Digital_data <- Digital_data %>%
+  left_join(flake_measurements, by = "squid")
 
-arrow3d(
-  p0 = coords[1, ],
-  p1 = res_measures$axial$point,
-  type = "extrusion",
-  col  = "green",
-  width  = 0.75,
-  barblen = 0.025
-)
-
-arrow3d(
-  p0 = coords[1, ],
-  p1 = res_measures$longax$point,
-  type = "extrusion",
-  col  = "purple",
-  width  = 0.75,
-  barblen = 0.025
-)
-
-
-arrow3d(
-  p0 = coords[1, ],
-  p1 = res_measures$box$point,
-  type = "extrusion",
-  col  = "brown",
-  width  = 0.75,
-  barblen = 0.025
-)
-
-segments3d(
-  res_measures$axial$width_axial_points,
-  col = "black",
-  lwd = 4
-)
-
-segments3d(
-  res_measures$box$width_box_points,
-  col = "black",
-  lwd = 4
-)
-
-segments3d(
-  res_measures$longax$width_longax_points,
-  col = "black",
-  lwd = 4
-)
+rm(list = setdiff(ls(), c("Data", "Data0", 
+                          "Flakes_GPA", 
+                          "Digital_data", "landmarks")))

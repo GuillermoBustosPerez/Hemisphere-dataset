@@ -40,10 +40,10 @@ MAC_results <- data.frame(
   mac = numeric()
 )
 
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   
   tem_data <- data.frame(

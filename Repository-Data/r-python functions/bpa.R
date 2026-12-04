@@ -89,10 +89,10 @@ BPA_results <- data.frame(
   bpa = numeric()
 )
 
-for (i in unique(landmarks$squid__squid)) {
+for (i in unique(landmarks$squid)) {
   
   landmarks2 <- landmarks %>% 
-    filter(squid__squid == i) %>%
+    filter(squid == i) %>%
     select(matches("x|y|z"))
   landmarks2 <- as.matrix(landmarks2)
   
