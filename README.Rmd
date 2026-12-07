@@ -51,6 +51,15 @@ The following data and code is publish under a Non Commercial 4.0 International 
 
 \ 
 
+## **Citation**   
+
+The current repository is  under evaluation for publication at *Scientific Data*. For review and transparency, the repository has been published at Zenodo. Pending review and acceptance of the manuscript, we ask that the Zenodo repository (with a persistent DOI) is cited:   
+
+
+`Bustos-Pérez, G., & McPherron, S. P. (2026). GuillermoBustosPerez/Hemisphere-dataset: Hemisphere v1.0.0 (Version v.1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24828902`
+
+\ 
+
 ## **Overview of the experiments**   
 
 All flakes were produced using the mechanical flaking machine known “Igor” [@dibbleIntroducingNewExperimental2009; @liSynthesisDibbleControlled2023]. This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder is attached to a rod assembly with a steel hammer tip. On activation, the rod assembly extends downwards, hitting the glass core located below and mimicking the “follow through” action of a flint knapper. The hammer is beveled to a flat tip as described in previous experimental set ups. We used hemisphere, optically clear K9 glass cores commercially available from Schreiber glass. These half hemisphere cores have two surfaces: a flat surface roughly corresponding to the equator of the sphere with a diameter of 6, 8 or 10 cm (this surface serves as the percussion surface); and the curved exterior surface of the sphere, from which the flakes were detached. Despite being industrially manufactured, there is some variability in the initial size and weight of both types of cores. On average, the 6 cm diameter cores weighed 125.18 ± 7.68 g and had an average height of 2.6 ± 0.1 cm; the 8 cm diameter cores weighed 277.64 ± 9.31 g and had an average height of 3.6 ± 0.1 cm; and the 10 cm diameter cores weighed and average of 561.75 ± 17.37g and had an average height of 4.65 ± 0.2 cm.   
@@ -114,10 +123,6 @@ The use of 3D meshes and landmark data creates opportunities to continuously dev
 **Major updates** correspond to substantial changes in repository structure and the integration of datasets generated through new experimental programs. This versioning strategy ensures both long‑term stability and the continued growth of the repository as new data and analytical tools become available.  
  
 \ 
-
-## **Citation**   
-
-The repository is currently maintained as a private GitHub repository. Upon acceptance of the manuscript, it will be deposited in Zenodo and assigned a persistent DOI, ensuring long‑term accessibility and citation of the dataset.  
 
 ## **References**   
 

@@ -7,7 +7,7 @@
 - Guillermo Busto-Pérez $`^{1,2,3}`$  
 - Shannon P. McPherron $`^{1}`$
 
-$`^1`$ Department of Human Origins, Max Planck Institute for
+$`^1`$ Departament of Human Origins, Max Planck Institute for
 Evolutionary Anthropology, Leipzig, Germany. Email:
 <guillermo.willbustos@gmail.com>;  
 $`^2`$ Institut Català de Paleoecologia Humana i Evolució Social
@@ -56,12 +56,24 @@ International (CC BY-NC 4.0) license. For more details, see the
 
  
 
+## **Citation**
+
+The current repository is under evaluation for publication at
+*Scientific Data*. For review and transparency, the repository has been
+published at Zenodo. Pending review and acceptance of the manuscript, we
+ask that the Zenodo repository (with a persistent DOI) is cited:
+
+`Bustos-Pérez, G., & McPherron, S. P. (2026). GuillermoBustosPerez/Hemisphere-dataset: Hemisphere v1.0.0 (Version v.1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24828902`
+
+ 
+
 ## **Overview of the experiments**
 
 All flakes were produced using the mechanical flaking machine known
 “Igor” ([Dibble and Rezek
 2009](#ref-dibbleIntroducingNewExperimental2009); [Li et al.
-2023](#ref-liSynthesisDibbleControlled2023)). This machine is composed of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
+2023](#ref-liSynthesisDibbleControlled2023)). This machine is composed
+of a pneumatic cylinder filled by compressed air. The pneumatic cylinder
 is attached to a rod assembly with a steel hammer tip. On activation,
 the rod assembly extends downwards, hitting the glass core located below
 and mimicking the “follow through” action of a flint knapper. The hammer
@@ -159,7 +171,7 @@ repository contents and supporting reproducible analysis.
     recording protocols, measurement units, and variable definitions.  
     The file
     [digital_variables](Repository-Data/docs/digital_variables.md)
-    details documentation for all digitally extracted variables. For
+    detailed documentation for all digitally extracted variables. For
     each variable, the documentation includes its description, unit of
     measurement, the landmarks and landmark indices used in the
     calculation, and direct links to the corresponding R or Python
@@ -172,7 +184,7 @@ repository contents and supporting reproducible analysis.
     measurements, while Hemi_digital_data.csv contains exclusively
     digitally extracted variables. “Hemi_unified_data.csv” integrates
     both sources into a single table, providing a consolidated dataset
-    for downstream data processing. The scans_metadata contains all
+    for downstream data processing. The scanns_metadata contains all
     information relative to scan quality.
 
 3)  The [Landmarks](Repository-Data/Landmarks) folder includes the
@@ -231,13 +243,6 @@ stability and the continued growth of the repository as new data and
 analytical tools become available.
 
  
-
-## **Citation**
-
-The repository is currently maintained as a private GitHub repository.
-Upon acceptance of the manuscript, it will be deposited in Zenodo and
-assigned a persistent DOI, ensuring long‑term accessibility and citation
-of the dataset.
 
 ## **References**
 
