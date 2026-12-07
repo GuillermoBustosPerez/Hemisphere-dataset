@@ -63,7 +63,7 @@ The current repository is under evaluation for publication at
 published at Zenodo. Pending review and acceptance of the manuscript, we
 ask that the Zenodo repository (with a persistent DOI) is cited:
 
-`Bustos-Pérez, G., & McPherron, S. P. (2026). GuillermoBustosPerez/Hemisphere-dataset: Hemisphere v1.0.0 (Version v.1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24828902`
+`Bustos-Pérez, G., & McPherron, S. P. (2026). The Hemisphere mechanical flaking dataset (Version v.1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24828902`
 
  
 
